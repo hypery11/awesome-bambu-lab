@@ -2,7 +2,7 @@
 
 ![Awesome Bambu Lab](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-316-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--04-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-337-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--07-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,22 +28,22 @@
 
 ## 本週新增
 
-2026-11-28 至 2026-12-04 新增的條目（依 git 紀錄整理）。
+2026-12-01 至 2026-12-07 新增的條目（依 git 紀錄整理）。
 
 - **[bambu-cloud-cli](https://github.com/Ozdotdotdot/bambu-cloud-cli)** — Linux x86_64 命令列工具，可在印表機維持一般雲端模式（不需 LAN-only 或開發者模式）下查看狀態、開始、暫停、繼續與停止列印：以 FTPS 上傳檔案，並驅動已登入 Bambu Studio 所用的官方網路外掛來簽署開始指令，因此 Bambu Handy 照常可用。 _(區網模式、API 與函式庫)_
 - **[bambu-mqtt (Layerdeck)](https://github.com/layerdeck/bambu-mqtt)** — 僅限區網的 Go 套件，由 bambu-timelapse 與 Layerdeck CLI 共用：TLS 上的 MQTT 遙測與指令、將回報解析為具型別的狀態、印表機的 FTPS 檔案存取，以及連線檢查（是否可連線、存取碼是否正確、LAN Only Liveview 是否開啟）。 _(區網模式、API 與函式庫)_
-- **[MakerWorld Stats](https://github.com/TheModSmith/makerworld-stats)** — Home Assistant 自訂整合（以 HACS 自訂儲存庫安裝），追蹤你的 MakerWorld 創作者數據：點數餘額、下載數、按讚數、收藏、追蹤者、收到的 Boost 與可用 Boost 代幣，每小時更新；不依賴 Bambu 印表機整合，使用非官方 API。 _(Home Assistant 與自動化)_
-- **[Sir prints-a-lot](https://github.com/pittishgunner/sir-prints-a-lot)** — Home Assistant App，把一台 Bambu Lab 印表機分享給家人朋友：即時鏡頭、目前列印、歷史與成本、線材庫存，以及共用的「下一個」佇列，每人有自己的帳號與角色（觀看、排隊、列印、管理），另有可選的 PC／Mac 橋接程式透過 Bambu Studio 送出排隊的列印；為配 AMS 的 P2S 製作，依現況分享。 _(Home Assistant 與自動化)_
+- **[BamDummy](https://github.com/vasilky3/BamDummy)** — 以 Python 模擬沒有 AMS、處於區網模式的 Bambu Lab A1 mini 印表機，用來在沒有實機時測試 Bambuddy：每台替身各有序號、存取碼與 IP，支援 TLS 上的 MQTT（8883）、隱式 FTPS（990）、JPEG 鏡頭（6000）與 SSDP，會保存上傳的 3MF 並模擬列印時間；附 Windows 回送網卡腳本，可在一台電腦上跑多台。 _(區網模式、API 與函式庫)_
 - **[Filament Tracker for Home Assistant](https://github.com/joeyjojo747/ha-filament-tracker)** — Home Assistant App：為搭配一台 AMS 的拓竹印表機記錄每捲線材（不限品牌）剩下幾克；它讀取 ha-bambulab 整合的實體（從不直接連印表機），每次列印後從用到的那捲扣掉用量。 _(Home Assistant 與自動化)_
 - **[SymconBambuLab](https://github.com/reblade69/SymconBambuLab)** — IP-Symcon 模組（為 H2C 開發，也支援 H2D、X1、P1 與 A1），透過區網 MQTT（TLS，8883 埠）直接讀取印表機狀態，不經拓竹雲端；預設只顯示狀態，印表機維持雲端模式、Bambu Handy 照常可用；README 有德文與英文。 _(Home Assistant 與自動化)_
 - **[MakerWorld Stats for Home Assistant (peggleg)](https://github.com/peggleg/ha-makerworld-stats)** — Home Assistant 自訂整合，設計上與 ha-bambulab 互補：追蹤 MakerWorld 禮品卡進度、以所選幣別顯示的可兌換金額、7 天點數累積速度，以及各模型的下載、列印、按讚與 boost 數。 _(Home Assistant 與自動化)_
 - **[Bambu Lab X2D Auto-Off](https://github.com/LMS235/bambu-x2d-autooff)** — 以區網 MQTT 唯讀監看 Bambu Lab X2D，附德／英文網頁儀表板（進度、溫度、AMS、錯誤），並透過 Tasmota 智慧插座安全自動斷電：僅在列印完成、機器冷卻且閒置後才關閉（韌體更新或 AMS 烘乾期間絕不斷電）；可選用 Pushover 通知。 _(Home Assistant 與自動化)_
+- **[P1S Print Monitor](https://github.com/1c3m4n/p1s-print-monitor)** — Home Assistant App（AGPL-3.0，amd64／aarch64），透過既有的 Bambu Lab 整合監看 Bambu P1S 機箱鏡頭：以本機 Obico 模型偵測炒麵狀失敗，完成鏡頭校正後還會把各零件與切片工作已完成的層數比對；發出警示事件、問題二元感測器並附自動化藍圖，推論在 CPU 上執行，影像留在本機。 _(Home Assistant 與自動化)_
 - **[bambu-a1-exhaustfan（fanctl）](https://github.com/ginbourbonwhisky/bambu-a1-exhaustfan)** — XIAO ESP32C3 外掛裝置：透過區網 MQTT 讀取拓竹 A1 mini 的噴頭與熱床溫度，自動調整 120 mm 4-pin PWM 排氣風扇（列印中強、冷卻前弱、溫度更低就停），另有按鈕可手動切換風速；附韌體、電路圖、PCB 與 3D 列印外殼；只讀取資料，不會操作印表機；README 為日文。 _(韌體與硬體改裝)_
 
 <details>
-<summary>本週另外新增 43 條</summary>
+<summary>本週另外新增 55 條</summary>
 
-- **[nudl](https://github.com/breadslicer-app/nudl)** — 開發初期、以 Rust 撰寫的 Bambu Lab 印表機 FDM 切片軟體，先從 A1 開始：讀取 Bambu Studio 設定檔、輸出 `.gcode.3mf` 封裝，並內建 G-code 的印表機安全檢查與比對工具；第一個目標是以快很多的速度做到與 Bambu Studio 相同的品質（AGPL-3.0）。 _(切片、設定檔與 G-code)_
+- **[SeizuCutter](https://github.com/seizu/seizuCutter)** — 桌面 App（Windows、macOS、Linux），在列印頭裝上彈簧式拖刀配件後，把 Bambu Lab 印表機當成切割機使用：匯入 SVG 或扁平 STL、擺到熱床上、校正後切割轉印貼紙、熱轉印膜、紙張或模板膜，全程透過區網、不需 Bambu Studio 或雲端；切割時印表機不加熱也不擠出。 _(韌體與硬體改裝)_
 - **[Print Doctor Tuner](https://github.com/andrea-cirillo/print-doctor)** — 單頁瀏覽器工具：依 Print Doctor 校正板（v1 或 Mini）的卡尺量測與目視檢查結果，對你的 Bambu Studio 製程預設（載入預設 `.json` 或切好的 `.3mf`）提出調整建議；完全在瀏覽器內執行，提供英文與義大利文介面。 _(切片、設定檔與 G-code)_
 - **[BambuStudio ARM64 (Windows)](https://github.com/mattalter2024/BambuStudio-arm64)** — 非官方的 Bambu Studio Windows ARM64／ARM64EC 建置（v02.09.02.62／master），給 Snapdragon X2 Elite 筆電使用，以 release zip 發布。 _(切片、設定檔與 G-code)_
 - **[print-preflight](https://github.com/sstangle73/print-preflight)** — 命令列工具，在送出前比對切好的 Bambu `.gcode.3mf` 與你的印表機（G-code 完整性、目標機型與其換色動作、噴嘴、列印板、線材、熱床溫度、沖刷量、brim、零件位置），並產生一張供人核准的檢查卡；為 GitLab 專案的 GitHub 鏡像。 _(切片、設定檔與 G-code)_
@@ -53,21 +53,27 @@
 - **[Bambu Print Wizard](https://github.com/FinixW/bambu-print-wizard)** — 非官方的單一檔案網頁精靈（簡體中文介面），給新手使用：回答印表機、列印物、受力與使用環境等問題後，產生繼承對應官方 Standard 預設的 Bambu Studio 工藝（process）使用者預設 `.json`，並提供擺放方向、線材建議與手動參數對照表。 _(切片、設定檔與 G-code)_
 - **[A1 Dancer — Dance Maker](https://github.com/koichirosugiyama/a1-dancer)** — 瀏覽器工具（英／日文），讓 A1 Dancer 人偶在 Bambu Lab A1 上跳舞：載入歌曲、逐小節編排舞步並預覽，再依你的印表機 Z 值輸出只移動 X 與 Z 的跳舞專用 G-code（不擠料、加熱關閉），存檔前會通過安全檢查。 _(切片、設定檔與 G-code)_
 - **[Bambu Lab M1006 Sound & Melody G-code Generator](https://github.com/rjt4455/bambu-m1006-sound-generator)** — 單一檔案、無相依套件的網頁應用，可將內建的旋律與主題曲或標準 `M300` 序列轉成 Bambu Lab 印表機用的三聲道 `M1006` 列印結束 G-code，並可在瀏覽器內試聽。 _(切片、設定檔與 G-code)_
+- **[Bambu Multi-Plate Sequencer](https://github.com/103Kangaroos/bambu-multiplate-sequencer)** — Windows 上的 Python 工具（瀏覽器介面、Tk 視窗或命令列），把多列印板的 Bambu Studio 3MF 合成一個 `.gcode.3mf` 任務：起始 G-code 只跑一次，列印板之間（也可在物件之間）暫停讓你清空熱床，之後每次重新加熱並列印清料線；列印板與檔案可重複、重排或略過，附熱床預覽與碰撞檢查。 _(切片、設定檔與 G-code)_
+- **[Start G-code Tuner (Bambu Studio patch)](https://github.com/dww2-lab/bambu-start-gcode-tuner)** — 非官方、AGPL-3.0 的 Bambu Studio 02.09.02.62 原始碼修補，在側邊欄與傳送列印對話框加入「起始 G-code」面板，透過註解掉 `machine_start_gcode` 中對應區塊，真正關閉 A1／A1 mini 的流量校準、熱床調平與校準線（傳送對話框的勾選在這兩款機型上不會略過）；README 為中文。 _(切片、設定檔與 G-code)_
+- **[Bambu Native PA for OrcaSlicer](https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA)** — 單檔 OrcaSlicer 切片流程外掛（GPL-3.0），把 Orca 的線性壓力提前指令 `M900 K… L1000 M10` 改寫成 Bambu 原生的 `M900 K…`，讓以 Bambu 流量動態校準量得、填在線材預設中的 K 值依印表機自己的 PA 模型套用，並在該次列印覆蓋料槽中的數值。 _(切片、設定檔與 G-code)_
+- **[Bambu Studio Unofficial Arabic Localization](https://github.com/suhail09s/BambuStudio-Unofficial-Arabic-Localization)** — 社群製作的 Bambu Studio Windows 版阿拉伯文介面（已在 02.09.02.63 與 02.09.01.70 x64 測試），以執行期附加元件安裝、不更動原本已簽章的執行檔，並讓 3D 文字工具支援阿拉伯字母連寫與由右至左排版，術語可自訂；README 為阿拉伯文，附英文概述。 _(切片、設定檔與 G-code)_
+- **[bambu-studio-pkg](https://github.com/nofuturekid/bambu-studio-pkg)** — 非官方的 Bambu Studio Arch Linux 套件，從原始碼建置並加入上游尚未發布的當機修正：GitHub Actions 追蹤上游發行版，在 Arch 容器中建置，並以 GitHub release 發布 `bambu-studio` 與 `bambu-studio-beta` 套件及 SHA256 校驗值。 _(切片、設定檔與 G-code)_
 - **[Plateful](https://github.com/YwVeEiS/Plateful)** — 自架網頁 App（AGPL-3.0，另有 Mac 與 Android App），以 OrcaSlicer 引擎在瀏覽器中切片，並傳送檔案與控制家中印表機（含 LAN 模式的拓竹 P1S／X1C），提供即時鏡頭、佇列、線材捲與統計。 _(列印農場與佇列)_
-- **[Bambu Auto Filament Organiser](https://github.com/spikerHC/bambu-auto-filament-organiser)** — Home Assistant 整合（已在 HACS 預設商店），為配 AMS 的 Bambu Lab 印表機管理線材庫存：每次列印後扣掉用掉的克數、某個顏色快用完時提醒，並會發現放進 AMS 卻沒登記在庫存裡的線材；附儀表板卡片與側邊面板，支援十種語言。 _(線材、AMS 與 RFID)_
-- **[3DFP AMS Sync](https://github.com/macdat-git/3dfp-ams-sync)** — Windows 工具（只用 Python 標準函式庫），透過區網 MQTT 讓你在 3dfilamentprofiles.com 上的線材位置與 Bambu Lab AMS 實際裝的線材保持一致，換下的線材會移到暫放架；支援 RFID 與手動設定的線材，需要 3DFP API 金鑰。與作者的 OrcaSlicer 3DFP 外掛搭配使用。 _(線材、AMS 與 RFID)_
+- **[FoxTrack Bridge](https://github.com/FoxesRCool1/FoxTrack-Bridge)** — 自架、免帳號的儀表板（MIT；Windows、macOS、Linux、Docker、Raspberry Pi），把 Bambu Lab（區網模式經 MQTT，或實驗性的雲端模式）、Klipper、OctoPrint 與 PrusaLink 印表機並排顯示，附鏡頭、手機通知、縮時、每次列印的成本紀錄，以及在你確認熱床已清空後才開始下一個檔案的列印佇列。 _(列印農場與佇列)_
 - **[Bambu RFID Tag Manager](https://github.com/lawyerinspace/mac-bambu-rfid-tag-manager)** — macOS App（Filament Tags）：用 Proxmark3 把社群 Bambu-Lab-RFID-Library 裡的拓竹線材 RFID 標籤複製到 MIFARE Classic 1K 魔術卡（Gen 4 FUID／UFUID）；可依材質、類型與顏色瀏覽、記錄已複製的標籤，並把原廠標籤排入佇列以 pull request 回饋社群。 _(線材、AMS 與 RFID)_
 - **[Spool Reader for Bambu Lab](https://github.com/Deadfox-maker/spool-reader-for-bambu-lab)** — 非官方 Android App：用手機 NFC（需支援 MIFARE Classic）讀取拓竹線材捲的 RFID 標籤，顯示線材類型、顏色、重量、線徑、溫度、烘乾設定、長度與生產日期，並可存成裝置上可搜尋的線材庫；只讀不寫、不需網路權限；提供德文與英文。 _(線材、AMS 與 RFID)_
 - **[HueJob printer helper](https://github.com/HusbandoMax/huejob-printer-helper)** — 小型 Windows 程式，在 HueJob（Kromacut 的分支）製作的分色分層列印期間，於家用網路監看 Bambu Lab 印表機（以區網存取碼走 TLS 上的 MQTT 與 FTPS）：從列印檔讀取換料表、逐一比對 AMS 各槽位、在第一層前暫停直到你確認線材，並在每次換料時發出警示音。 _(線材、AMS 與 RFID)_
 - **[BAMBUddy Kiosk](https://github.com/sepffuzzball/bambuddy-kiosk)** — 以條碼掃描器操作的 Bambuddy 線材管理 kiosk 前端（Debian arm64 樹莓派上的 Chromium kiosk，或以 Docker 執行 Flask 應用），另附在 Niimbot B1 列印線材標籤的本機代理程式；它只轉發到 Bambuddy 後端，從不直接控制印表機。 _(線材、AMS 與 RFID)_
+- **[Bambu Spool Scan (Flipper Zero)](https://github.com/Biggoan1/flipper-bambu-spool)** — Flipper Zero App（MIT），可快速掃描 Bambu Lab 線材捲的 RFID 標籤，在裝置上由 UID 推導該標籤的 MIFARE Classic 金鑰，顯示線材種類、顏色、重量、長度與生產日期，並在 SD 卡的 CSV 中新增一列；附取出 CSV 並合併成庫存的腳本。 _(線材、AMS 與 RFID)_
+- **[Bambu RFID Manager for Flipper Zero](https://github.com/tommydino/bambu-rfid-manager)** — 給官方韌體的 Flipper Zero App（GPL-3.0），掃描 Bambu 線材標籤（MIFARE Classic 1K）並存進本機線材庫，顯示材質細節與顏色名稱，可匯入內建 NFC App 的傾印檔，並有受保護、實驗性的資料區塊寫入功能，只寫入 UID 相同的目標；不會產生已簽章的標籤資料。 _(線材、AMS 與 RFID)_
+- **[Bambu SnapTap](https://github.com/PnutCN/bambu-snaptap)** — 離線 Android App，用相機拍攝無標示或第三方線材，透過裝置端 OCR 與取色比對官方 Bambu 色票，並把結果寫入空白 MIFARE Classic 1K 標籤供 AMS 與 AMS Lite 使用；不連雲端，也不需 Google Play 服務；README 為英文與簡體中文。 _(線材、AMS 與 RFID)_
+- **[Spooly](https://github.com/lostwizards/spooly)** — 以 Rust 撰寫的原生 macOS 與 Windows App（MIT），追蹤 Bambu Lab 印表機的線材捲：每捲剩餘克數、每次列印用了哪一捲（來自 Bambu Cloud 紀錄與你切好的 `.3mf` 檔）、每次與每月花費、待列印清單，以及線材不足通知；支援英文與義大利文。 _(線材、AMS 與 RFID)_
 - **[PlateSentry](https://github.com/OnurCem/platesentry)** — 在本機執行的拓竹列印失敗監看工具：透過 Ollama 跑視覺語言模型（預設 `gemma3:4b`），搭配列印工作 3MF 的切片預覽與印表機 MQTT 狀態檢查內建鏡頭畫面，找出炒麵、零件脫落與懸空列印，再以 macOS 通知或 ntfy 提醒，在 LAN-only + 開發者模式下可自動暫停。 _(鏡頭與縮時)_
 - **[Print Autopsy](https://github.com/csherm08/print-autopsy)** — Node 程式：在區網內監看拓竹印表機，從 LAN 即時影像擷取每一層的畫面（沒有時改從 FTP 抓印表機自己的縮時影片），再用你的 Anthropic API 金鑰請 Claude 解釋失敗或取消的列印出了什麼問題。 _(鏡頭與縮時)_
 - **[bambu-print-live-viewer](https://github.com/jiminy-macca/bambu-print-live-viewer)** — 自架、唯讀的網頁，給 LAN-only 模式的拓竹印表機用：由 mediamtx 把 RTSPS 鏡頭重新封裝成 HLS（不轉碼），再由無相依套件的 Node 伺服器搭配 MQTT 的列印工作、進度、溫度與 AMS 線材一起顯示；存取碼只留在主機上，且只在有列印工作時才提供鏡頭畫面。 _(鏡頭與縮時)_
 - **[Bambu Lab Print Progress Overlay for OBS](https://github.com/Vincius-Lemos/bambu-lab-obs-print-progress)** — 在 Windows 本機執行的 Python 橋接程式，讀取印表機的區網 MQTT 狀態（LAN Only 模式），提供透明的 OBS 瀏覽器來源，顯示剩餘時間、百分比、層數、溫度、目前階段與預估完成時間，並可選擇在開始、完成與失敗時驅動 USB 警示燈。 _(鏡頭與縮時)_
 - **[Bambu Twitch Liveview](https://github.com/LordEisenfaust/bambu-twitch-liveview)** — 在直播電腦上執行的 Node.js App，把印表機變成 OBS 場景（1920×1080 瀏覽器來源），顯示鏡頭、列印進度與設計頁面，只與區網內的印表機通訊；每台印表機各有一個場景網址，由本機控制頁管理。 _(鏡頭與縮時)_
-- **[BambuMonitor](https://github.com/Magiske/BambuMonitor)** — 只走區網的 Bambu Lab P1S 觸控監看與控制器，跑在 Guition JC8048W550C（ESP32-S3、5 吋 800×480）上：列印中 G-code 的 3D 側視圖、進度與溫度、鏡頭、控制與線材頁面；靈感來自 XTouch 與 Panda Touch。 _(儀表板、螢幕與 App)_
-- **[Bambu Print Sync](https://github.com/grissspy/obsidian-bambu-print-sync)** — Obsidian 外掛，把每次列印變成一則筆記：在佇列看板上規劃列印、從 Bambu Lab 雲端列印紀錄匯入實際時間、線材與結果、把列印連到線材並算出成本，用 Bases 表格呈現歷史與花費。 _(儀表板、螢幕與 App)_
-- **[Bambu Scan for Linux](https://github.com/Zhujingxi/Bambu-Scan-Flatpak)** — 非官方 Flatpak，透過 Wine 在 Linux 上執行 Bambu Lab 只有 Windows 版的 S1 3D 掃描器軟體 Bambu Scan，內含 NVIDIA GPU 橋接與 Wi-Fi 橋接；不含任何 Bambu Lab 軟體（需自備官方安裝檔），需要 NVIDIA 顯示卡。 _(儀表板、螢幕與 App)_
+- **[PrinterCam Wallpaper](https://github.com/patchikins/printercam-wallpaper)** — 小型 macOS 選單列 App，把 Bambu Lab P1 系列或 A1 印表機的即時鏡頭畫面設為每個螢幕與桌面空間的桌布；使用印表機 IP 與區網存取碼（存在鑰匙圈），需開啟區網即時影像。 _(鏡頭與縮時)_
 - **[Bambu LAN Status](https://github.com/kedidie/bambu-lan-status)** — 精簡、唯讀的 Android App，給 LAN-only 模式的拓竹印表機：依印表機的網路廣播自動找到機器，透過區網 MQTT 顯示狀態、檔名、進度、層數、剩餘時間、溫度、風扇與 HMS 代碼，並可看 P1P／P1S（以及 A1／A1 mini）的機內鏡頭；從不送出列印或控制指令。 _(儀表板、螢幕與 App)_
 - **[NozzleWatch](https://github.com/Tiroxe/NozzleWatch)** — 單一檔案的本機儀表板（Go），透過區網 MQTT 連接拓竹印表機，不需帳號或雲端：狀態、AMS 線材、即時鏡頭、HMS 錯誤、含電費與線材成本的列印紀錄並可匯出 CSV／Excel、Windows 與 ntfy 通知、OBS 疊加畫面，以及以 PIN 保護的手機存取；介面有法、英、德、西文。 _(儀表板、螢幕與 App)_
 - **[PrintPeek](https://github.com/bossvwv/PrintPeek)** — 非官方、唯讀的 macOS 選單列 App（Swift），直接從區網顯示一台或多台拓竹印表機的進度與剩餘時間，另有工作名稱、層數、預計完成時間、溫度與錯誤；不需帳號或雲端。 _(儀表板、螢幕與 App)_
@@ -80,12 +86,18 @@
 - **[Bambu Controller](https://github.com/maestro3517/bambu-controller)** — 原生 macOS 選單列 App（以 A1 mini 開發），給手動換線材的使用者：顯示目前裝載的線材、下一個預定暫停點，以及每次暫停該換上哪一卷（透過 FTPS 讀取工作的 `.3mf`），狀態與 HMS 錯誤提示，並提供溫度、風扇、速度、燈光與移動軸的控制面板。 _(儀表板、螢幕與 App)_
 - **[Open Deck](https://github.com/mateomodar/Open-Deck)** — 在 7 吋 Waveshare ESP32-S3 觸控螢幕上執行的本機多台印表機儀表板，支援 Bambu Lab、Creality、Prusa 與 Klipper 印表機（含 Snapmaker U1）：進度、剩餘時間、預覽、溫度、線材、暫停與停止，不需雲端、Raspberry Pi 或 Home Assistant；可從瀏覽器安裝，MakerWorld 上有可列印的外殼。 _(儀表板、螢幕與 App)_
 - **[Meerkat Bambu printer plugin](https://github.com/nschmidt34/meerkat-plugin-bambu-printer)** — Meerkat（Linux）應用的「3D-Printer」小工具外掛，以 TLS 上的 MQTT 監看區網模式的 Bambu Lab 印表機：狀態列進度、溫度、風扇、線材、錯誤、機艙鏡頭與唯讀終端機；開啟開發者模式後可暫停、繼續、停止並調整速度、風扇與燈光，且只能透過你指定的程式開始列印，並會固定印表機憑證。 _(儀表板、螢幕與 App)_
-- **[bambu-mcp (smarthomeaf)](https://github.com/smarthomeaf/bambu-mcp)** — 自架的 Bambu Lab 印表機 MCP 伺服器，狀態、AMS 與鏡頭優先從 Home Assistant 的 ha-bambulab 整合讀取，上傳與列印指令則直接走區網（MQTT、FTPS、RTSPS）；支援多台印表機，任何實體動作都先預覽再確認、溫度有上限，每次列印前會做預檢；在 X1C 上測試。 _(橋接與 AI 代理)_
+- **[Handy Printer](https://github.com/fearmikey/HandyPrinter)** — 開源（GPL-3.0）的 Bambu Lab Android 周邊 App，只透過區網運作：SSDP 探索、憑證綁定、即時狀態與 HMS 代碼、控制功能、X1/H2 與 P1/A1 鏡頭、AMS 料槽編輯，以及透過 FTPS 瀏覽、上傳與列印檔案，不需帳號或雲端。 _(儀表板、螢幕與 App)_
+- **[Bambu Lab Remote File Manager](https://github.com/VanillaNahida/BambuLab-remote-file-manager)** — PyQt6 桌面 App（已在 A1／A1 mini 實測），以雙欄介面透過區網 FTP 瀏覽 Bambu Lab 印表機的儲存空間：上傳檔案與資料夾、下載縮時影片與紀錄檔、批次下載與刪除、重新命名，以 SSDP 與連接埠掃描尋找印表機，並透過 MQTT 查看列印狀態；README 為中文。 _(儀表板、螢幕與 App)_
+- **[Bambu Companion for Omarchy](https://github.com/thetxeagle/omarchy-bambu-companion)** — 唯讀的 Omarchy 工具列外掛，適用多台連雲端的 Bambu Lab 印表機（不開 LAN Only），透過區網 MQTT 在同一面板顯示進度、預估完成時間、警告與 AMS 線材，並可在支援的機型上透過 RTSPS 開啟機箱即時畫面；已在兩台 H2S 上測試。 _(儀表板、螢幕與 App)_
+- **[Bambu Monitor (weslocke)](https://github.com/weslocke/Bambu-Monitor)** — 自架的監看與列印紀錄工具，由 Printvault 延伸開發，縮時下載方式取自 bambu-timelapse-sync：在一般雲端模式下透過區網追蹤印表機，每台一張卡片（鏡頭、進度、溫度、AMS 料槽），附隨列印成長的 3D 模型、每次列印的頁面、自動縮時、統計與保養；沒有登入機制，只適合在信任的網路使用。 _(儀表板、螢幕與 App)_
+- **[PrintPet Kindle](https://github.com/ericwubeta/printpet-kindle)** — 給已越獄 Kindle 電子墨水閱讀器的唯讀 Bambu Lab 列印進度與 AMS 顯示（已在 Kindle KT3 測試）：以 Bambu 帳號登入，最多顯示八台印表機、每頁四台，點選可看單台詳情；AGPL-3.0，以 Go 建置；README 為中文，另有英文版。 _(儀表板、螢幕與 App)_
 - **[bambu-studio-mcp](https://github.com/alexnodeland/bambu-studio-mcp)** — 非官方 CLI 與 MCP 伺服器，可在 macOS 上操作 Bambu Studio：開啟、切片、預覽與傳送底板，並讀取印表機狀態與鏡頭。 _(橋接與 AI 代理)_
 - **[MakerWorld MCP V2](https://github.com/JohnnyTheTank/makerworld-mpc-v2)** — 非官方的 MakerWorld MCP 伺服器，讓 Claude、Cursor 或 VS Code 搜尋模型、比較列印設定檔、閱讀評分與留言、下載 3MF 檔案並管理自己的收藏。 _(橋接與 AI 代理)_
 - **[PrinterLink](https://github.com/JeremyPappas/printerlink)** — macOS 背景服務，以唯讀區網連線監看每台 Bambu Lab 印表機（狀態、工作、溫度、AMS、以白話說明的 HMS 錯誤），並提供給 Claude Desktop 與 Claude Code 的 MCP 伺服器；暫停、繼續、停止、速度與燈光等指令必須在 Mac 上點選確認對話框後才會送出，也能輸出狀態 `.md`／`.json` 檔。 _(橋接與 AI 代理)_
 - **[3d-printing-skills](https://github.com/himanshusaleria/3d-printing-skills)** — 六個為 Bambu Lab 印表機與 Bambu Studio 打造的 Claude Code 技能，來自真實列印紀錄：依照片與實際 G-code 診斷列印問題、列印前檢查模型、以 Bambu Studio 命令列搭配正確預設切片、可列印設計規則，以及列印日誌；已在搭配 AMS Lite 的 A1 上測試。 _(橋接與 AI 代理)_
 - **[CyberBrick Hardware Library](https://github.com/will-17173/cyberbrick-hardware-library)** — 獨立維護的 Agent Skill，協助在遙控模型、列印支架與外殼中使用 Bambu Lab CyberBrick 零件：含 36 筆的零件索引，以及指向官方 CAD 與規格的來源指南。 _(橋接與 AI 代理)_
+- **[PrintWarden](https://github.com/JMHManagement/printwarden)** — 在自家網路執行的自架控制器（MIT），適用 Bambu Lab A1 與 P1S：以 PIN 保護的網頁儀表板，附鏡頭與 3D 刀具路徑檢視；失敗監看（可選的 Obico 偵測器加上 Claude 檢視鏡頭）只會暫停、絕不取消失敗的列印；Claude 連接器可查看、暫停，或把模型連結切片後開始列印；另有線材追蹤、紀錄與縮時。 _(橋接與 AI 代理)_
+- **[OwO Print](https://github.com/OwO-Workshop/owo-print)** — Apache-2.0 授權、僅限區網的印表機控制工具，給 Apple Silicon Mac 使用，針對處於 LAN Only + 開發者模式的 Bambu Lab H2C：TLS 上的 MQTT 用戶端與 FTPS 上傳器、透過 OrcaSlicer／Bambu Studio 命令列的無介面切片、即時鏡頭與遙測 WebView，以及給程式碼代理的 MCP 伺服器；只接受私有網段位址。 _(橋接與 AI 代理)_
 
 </details>
 
@@ -171,6 +183,7 @@
 - **[Bambu Nextcloud Sync](https://github.com/stefanwendelmann/bambu-nextcloud-sync)** — Docker 容器，以 FTPS（990 埠、區網存取碼）讀取 Bambu Lab 印表機的本機儲存空間，透過 rclone 與 WebDAV 把 `.3mf` 專案檔單向複製到 Nextcloud 資料夾；只讀取印表機、絕不刪除任何檔案，並略過縮時影片、縮圖與 G-code。早期版本，尚未有實機測試紀錄。
 - **[bambu-cloud-cli](https://github.com/Ozdotdotdot/bambu-cloud-cli)** — Linux x86_64 命令列工具，可在印表機維持一般雲端模式（不需 LAN-only 或開發者模式）下查看狀態、開始、暫停、繼續與停止列印：以 FTPS 上傳檔案，並驅動已登入 Bambu Studio 所用的官方網路外掛來簽署開始指令，因此 Bambu Handy 照常可用。
 - **[bambu-mqtt (Layerdeck)](https://github.com/layerdeck/bambu-mqtt)** — 僅限區網的 Go 套件，由 bambu-timelapse 與 Layerdeck CLI 共用：TLS 上的 MQTT 遙測與指令、將回報解析為具型別的狀態、印表機的 FTPS 檔案存取，以及連線檢查（是否可連線、存取碼是否正確、LAN Only Liveview 是否開啟）。
+- **[BamDummy](https://github.com/vasilky3/BamDummy)** — 以 Python 模擬沒有 AMS、處於區網模式的 Bambu Lab A1 mini 印表機，用來在沒有實機時測試 Bambuddy：每台替身各有序號、存取碼與 IP，支援 TLS 上的 MQTT（8883）、隱式 FTPS（990）、JPEG 鏡頭（6000）與 SSDP，會保存上傳的 3MF 並模擬列印時間；附 Windows 回送網卡腳本，可在一台電腦上跑多台。
 
 ## Home Assistant 與自動化
 
@@ -212,6 +225,7 @@
 - **[SymconBambuLab](https://github.com/reblade69/SymconBambuLab)** — IP-Symcon 模組（為 H2C 開發，也支援 H2D、X1、P1 與 A1），透過區網 MQTT（TLS，8883 埠）直接讀取印表機狀態，不經拓竹雲端；預設只顯示狀態，印表機維持雲端模式、Bambu Handy 照常可用；README 有德文與英文。
 - **[MakerWorld Stats for Home Assistant (peggleg)](https://github.com/peggleg/ha-makerworld-stats)** — Home Assistant 自訂整合，設計上與 ha-bambulab 互補：追蹤 MakerWorld 禮品卡進度、以所選幣別顯示的可兌換金額、7 天點數累積速度，以及各模型的下載、列印、按讚與 boost 數。
 - **[Bambu Lab X2D Auto-Off](https://github.com/LMS235/bambu-x2d-autooff)** — 以區網 MQTT 唯讀監看 Bambu Lab X2D，附德／英文網頁儀表板（進度、溫度、AMS、錯誤），並透過 Tasmota 智慧插座安全自動斷電：僅在列印完成、機器冷卻且閒置後才關閉（韌體更新或 AMS 烘乾期間絕不斷電）；可選用 Pushover 通知。
+- **[P1S Print Monitor](https://github.com/1c3m4n/p1s-print-monitor)** — Home Assistant App（AGPL-3.0，amd64／aarch64），透過既有的 Bambu Lab 整合監看 Bambu P1S 機箱鏡頭：以本機 Obico 模型偵測炒麵狀失敗，完成鏡頭校正後還會把各零件與切片工作已完成的層數比對；發出警示事件、問題二元感測器並附自動化藍圖，推論在 CPU 上執行，影像留在本機。
 
 ## 韌體與硬體改裝
 
@@ -234,6 +248,7 @@
 - **[Panda State](https://github.com/ImSammyTTV/Panda-State)** — BIQU ESP32-C3 Panda 燈板（P2S/X2D 用的 Panda Status P2 等）的開源替代韌體，增加燈效，並支援透過 MQTT 接 Home Assistant 與開放 HTTP API。
 - **[BamButton-IDF](https://github.com/FLsmaier/BamButton-IDF)** — Bambutton 的純 ESP-IDF 移植版，用於 ESP32-C3 Super Mini：實體按鈕會輪詢 Bambuddy，在印表機等待清空列印板時閃爍 LED，按下後透過 Bambuddy API 送出清板確認；透過板子自己的熱點進行設定。
 - **[bambu-a1-exhaustfan（fanctl）](https://github.com/ginbourbonwhisky/bambu-a1-exhaustfan)** — XIAO ESP32C3 外掛裝置：透過區網 MQTT 讀取拓竹 A1 mini 的噴頭與熱床溫度，自動調整 120 mm 4-pin PWM 排氣風扇（列印中強、冷卻前弱、溫度更低就停），另有按鈕可手動切換風速；附韌體、電路圖、PCB 與 3D 列印外殼；只讀取資料，不會操作印表機；README 為日文。
+- **[SeizuCutter](https://github.com/seizu/seizuCutter)** — 桌面 App（Windows、macOS、Linux），在列印頭裝上彈簧式拖刀配件後，把 Bambu Lab 印表機當成切割機使用：匯入 SVG 或扁平 STL、擺到熱床上、校正後切割轉印貼紙、熱轉印膜、紙張或模板膜，全程透過區網、不需 Bambu Studio 或雲端；切割時印表機不加熱也不擠出。
 
 ## 切片、設定檔與 G-code
 
@@ -290,6 +305,11 @@
 - **[Bambu Print Wizard](https://github.com/FinixW/bambu-print-wizard)** — 非官方的單一檔案網頁精靈（簡體中文介面），給新手使用：回答印表機、列印物、受力與使用環境等問題後，產生繼承對應官方 Standard 預設的 Bambu Studio 工藝（process）使用者預設 `.json`，並提供擺放方向、線材建議與手動參數對照表。
 - **[A1 Dancer — Dance Maker](https://github.com/koichirosugiyama/a1-dancer)** — 瀏覽器工具（英／日文），讓 A1 Dancer 人偶在 Bambu Lab A1 上跳舞：載入歌曲、逐小節編排舞步並預覽，再依你的印表機 Z 值輸出只移動 X 與 Z 的跳舞專用 G-code（不擠料、加熱關閉），存檔前會通過安全檢查。
 - **[Bambu Lab M1006 Sound & Melody G-code Generator](https://github.com/rjt4455/bambu-m1006-sound-generator)** — 單一檔案、無相依套件的網頁應用，可將內建的旋律與主題曲或標準 `M300` 序列轉成 Bambu Lab 印表機用的三聲道 `M1006` 列印結束 G-code，並可在瀏覽器內試聽。
+- **[Bambu Multi-Plate Sequencer](https://github.com/103Kangaroos/bambu-multiplate-sequencer)** — Windows 上的 Python 工具（瀏覽器介面、Tk 視窗或命令列），把多列印板的 Bambu Studio 3MF 合成一個 `.gcode.3mf` 任務：起始 G-code 只跑一次，列印板之間（也可在物件之間）暫停讓你清空熱床，之後每次重新加熱並列印清料線；列印板與檔案可重複、重排或略過，附熱床預覽與碰撞檢查。
+- **[Start G-code Tuner (Bambu Studio patch)](https://github.com/dww2-lab/bambu-start-gcode-tuner)** — 非官方、AGPL-3.0 的 Bambu Studio 02.09.02.62 原始碼修補，在側邊欄與傳送列印對話框加入「起始 G-code」面板，透過註解掉 `machine_start_gcode` 中對應區塊，真正關閉 A1／A1 mini 的流量校準、熱床調平與校準線（傳送對話框的勾選在這兩款機型上不會略過）；README 為中文。
+- **[Bambu Native PA for OrcaSlicer](https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA)** — 單檔 OrcaSlicer 切片流程外掛（GPL-3.0），把 Orca 的線性壓力提前指令 `M900 K… L1000 M10` 改寫成 Bambu 原生的 `M900 K…`，讓以 Bambu 流量動態校準量得、填在線材預設中的 K 值依印表機自己的 PA 模型套用，並在該次列印覆蓋料槽中的數值。
+- **[Bambu Studio Unofficial Arabic Localization](https://github.com/suhail09s/BambuStudio-Unofficial-Arabic-Localization)** — 社群製作的 Bambu Studio Windows 版阿拉伯文介面（已在 02.09.02.63 與 02.09.01.70 x64 測試），以執行期附加元件安裝、不更動原本已簽章的執行檔，並讓 3D 文字工具支援阿拉伯字母連寫與由右至左排版，術語可自訂；README 為阿拉伯文，附英文概述。
+- **[bambu-studio-pkg](https://github.com/nofuturekid/bambu-studio-pkg)** — 非官方的 Bambu Studio Arch Linux 套件，從原始碼建置並加入上游尚未發布的當機修正：GitHub Actions 追蹤上游發行版，在 Arch 容器中建置，並以 GitHub release 發布 `bambu-studio` 與 `bambu-studio-beta` 套件及 SHA256 校驗值。
 
 ## 列印農場與佇列
 
@@ -309,10 +329,11 @@
 - **[Panda Connect](https://github.com/Skaronator/panda-connect)** — 給自架 Prusa Connect 伺服器用的本機 Bambu Lab 印表機驅動，讓混合機隊能在同一處管理：在區網模式下直接透過 MQTT/TLS 與印表機連線，不需要 Bambu 帳號或雲端；H3C 的控制功能已經實機驗證，其他機型先以唯讀監控啟用。
 - **[printfarm-planner](https://github.com/projectbin07-stack/printfarm-planner)** — 為混合印表機群（Bambu Lab P1S、A1、A1 Mini 或自訂機型）規劃生產排程，考量操作人員在場時段、AMS、材料與噴嘴限制，輸出排程、稼動率數據與可在瀏覽器開啟的甘特圖。
 - **[InvenTree Bambuddy](https://github.com/nemccarthy/inventree-bambuddy)** — 透過 Bambuddy 列印零件的 InvenTree 外掛：把零件連到切片檔，按下 Print 即建立製造工單並把列印板排入 Bambuddy 佇列（暫不開印），印完後把良品入庫；也可在庫存低於下限時自動排印。
-- **[bambu-autoeject](https://github.com/bullsrobo-boop/bambu-autoeject)** — 把多個切好的列印板合併成一個 Bambu Lab A1 任務：每印完一件就讓熱床降溫、用噴頭把零件從前方推下，再開始下一件，不需額外硬體或改韌體；目前為 alpha 版，尚未在實機上測試。
+- **[bambu-autoeject](https://github.com/marcosz190/bambu-autoeject)** — 把多個切好的列印板合併成一個 Bambu Lab A1 任務：每印完一件就讓熱床降溫、用噴頭把零件從前方推下，再開始下一件，不需額外硬體或改韌體；目前為 alpha 版，尚未在實機上測試。
 - **[kanbambu](https://github.com/akilea/kanbambu)** — 自架的列印專案看板（FastAPI + SQLite，Docker）：拖入 .gcode.3mf 即可讀出列印時間、每色克數與預覽圖，並追蹤份數、列印板、成功與失敗及重印紀錄；不連 Bambu 雲端也不連印表機。README 為法文。
 - **[Plate Relay (Bambu Lab Team Print Queue)](https://github.com/rxdage/bambu-lab-team-print-queue)** — 自架的多人列印佇列（Docker Compose 或 Python），給共用一台 Bambu Lab 印表機的團隊：每人用自己的帳號提交 `.3mf` 或 `.gcode.3mf`，看得到輪到誰、確認清盤後交接給下一單，並可按零件記錄實物結果；實際開印仍在 Bambu Studio 進行。README 以簡體中文為主。
 - **[Plateful](https://github.com/YwVeEiS/Plateful)** — 自架網頁 App（AGPL-3.0，另有 Mac 與 Android App），以 OrcaSlicer 引擎在瀏覽器中切片，並傳送檔案與控制家中印表機（含 LAN 模式的拓竹 P1S／X1C），提供即時鏡頭、佇列、線材捲與統計。
+- **[FoxTrack Bridge](https://github.com/FoxesRCool1/FoxTrack-Bridge)** — 自架、免帳號的儀表板（MIT；Windows、macOS、Linux、Docker、Raspberry Pi），把 Bambu Lab（區網模式經 MQTT，或實驗性的雲端模式）、Klipper、OctoPrint 與 PrusaLink 印表機並排顯示，附鏡頭、手機通知、縮時、每次列印的成本紀錄，以及在你確認熱床已清空後才開始下一個檔案的列印佇列。
 
 ## 線材、AMS 與 RFID
 
@@ -352,6 +373,10 @@
 - **[Spool Reader for Bambu Lab](https://github.com/Deadfox-maker/spool-reader-for-bambu-lab)** — 非官方 Android App：用手機 NFC（需支援 MIFARE Classic）讀取拓竹線材捲的 RFID 標籤，顯示線材類型、顏色、重量、線徑、溫度、烘乾設定、長度與生產日期，並可存成裝置上可搜尋的線材庫；只讀不寫、不需網路權限；提供德文與英文。
 - **[HueJob printer helper](https://github.com/HusbandoMax/huejob-printer-helper)** — 小型 Windows 程式，在 HueJob（Kromacut 的分支）製作的分色分層列印期間，於家用網路監看 Bambu Lab 印表機（以區網存取碼走 TLS 上的 MQTT 與 FTPS）：從列印檔讀取換料表、逐一比對 AMS 各槽位、在第一層前暫停直到你確認線材，並在每次換料時發出警示音。
 - **[BAMBUddy Kiosk](https://github.com/sepffuzzball/bambuddy-kiosk)** — 以條碼掃描器操作的 Bambuddy 線材管理 kiosk 前端（Debian arm64 樹莓派上的 Chromium kiosk，或以 Docker 執行 Flask 應用），另附在 Niimbot B1 列印線材標籤的本機代理程式；它只轉發到 Bambuddy 後端，從不直接控制印表機。
+- **[Bambu Spool Scan (Flipper Zero)](https://github.com/Biggoan1/flipper-bambu-spool)** — Flipper Zero App（MIT），可快速掃描 Bambu Lab 線材捲的 RFID 標籤，在裝置上由 UID 推導該標籤的 MIFARE Classic 金鑰，顯示線材種類、顏色、重量、長度與生產日期，並在 SD 卡的 CSV 中新增一列；附取出 CSV 並合併成庫存的腳本。
+- **[Bambu RFID Manager for Flipper Zero](https://github.com/tommydino/bambu-rfid-manager)** — 給官方韌體的 Flipper Zero App（GPL-3.0），掃描 Bambu 線材標籤（MIFARE Classic 1K）並存進本機線材庫，顯示材質細節與顏色名稱，可匯入內建 NFC App 的傾印檔，並有受保護、實驗性的資料區塊寫入功能，只寫入 UID 相同的目標；不會產生已簽章的標籤資料。
+- **[Bambu SnapTap](https://github.com/PnutCN/bambu-snaptap)** — 離線 Android App，用相機拍攝無標示或第三方線材，透過裝置端 OCR 與取色比對官方 Bambu 色票，並把結果寫入空白 MIFARE Classic 1K 標籤供 AMS 與 AMS Lite 使用；不連雲端，也不需 Google Play 服務；README 為英文與簡體中文。
+- **[Spooly](https://github.com/lostwizards/spooly)** — 以 Rust 撰寫的原生 macOS 與 Windows App（MIT），追蹤 Bambu Lab 印表機的線材捲：每捲剩餘克數、每次列印用了哪一捲（來自 Bambu Cloud 紀錄與你切好的 `.3mf` 檔）、每次與每月花費、待列印清單，以及線材不足通知；支援英文與義大利文。
 
 ## 鏡頭與縮時
 
@@ -372,6 +397,7 @@
 - **[bambu-print-live-viewer](https://github.com/jiminy-macca/bambu-print-live-viewer)** — 自架、唯讀的網頁，給 LAN-only 模式的拓竹印表機用：由 mediamtx 把 RTSPS 鏡頭重新封裝成 HLS（不轉碼），再由無相依套件的 Node 伺服器搭配 MQTT 的列印工作、進度、溫度與 AMS 線材一起顯示；存取碼只留在主機上，且只在有列印工作時才提供鏡頭畫面。
 - **[Bambu Lab Print Progress Overlay for OBS](https://github.com/Vincius-Lemos/bambu-lab-obs-print-progress)** — 在 Windows 本機執行的 Python 橋接程式，讀取印表機的區網 MQTT 狀態（LAN Only 模式），提供透明的 OBS 瀏覽器來源，顯示剩餘時間、百分比、層數、溫度、目前階段與預估完成時間，並可選擇在開始、完成與失敗時驅動 USB 警示燈。
 - **[Bambu Twitch Liveview](https://github.com/LordEisenfaust/bambu-twitch-liveview)** — 在直播電腦上執行的 Node.js App，把印表機變成 OBS 場景（1920×1080 瀏覽器來源），顯示鏡頭、列印進度與設計頁面，只與區網內的印表機通訊；每台印表機各有一個場景網址，由本機控制頁管理。
+- **[PrinterCam Wallpaper](https://github.com/patchikins/printercam-wallpaper)** — 小型 macOS 選單列 App，把 Bambu Lab P1 系列或 A1 印表機的即時鏡頭畫面設為每個螢幕與桌面空間的桌布；使用印表機 IP 與區網存取碼（存在鑰匙圈），需開啟區網即時影像。
 
 ## 儀表板、螢幕與 App
 
@@ -446,6 +472,11 @@
 - **[Bambu Controller](https://github.com/maestro3517/bambu-controller)** — 原生 macOS 選單列 App（以 A1 mini 開發），給手動換線材的使用者：顯示目前裝載的線材、下一個預定暫停點，以及每次暫停該換上哪一卷（透過 FTPS 讀取工作的 `.3mf`），狀態與 HMS 錯誤提示，並提供溫度、風扇、速度、燈光與移動軸的控制面板。
 - **[Open Deck](https://github.com/mateomodar/Open-Deck)** — 在 7 吋 Waveshare ESP32-S3 觸控螢幕上執行的本機多台印表機儀表板，支援 Bambu Lab、Creality、Prusa 與 Klipper 印表機（含 Snapmaker U1）：進度、剩餘時間、預覽、溫度、線材、暫停與停止，不需雲端、Raspberry Pi 或 Home Assistant；可從瀏覽器安裝，MakerWorld 上有可列印的外殼。
 - **[Meerkat Bambu printer plugin](https://github.com/nschmidt34/meerkat-plugin-bambu-printer)** — Meerkat（Linux）應用的「3D-Printer」小工具外掛，以 TLS 上的 MQTT 監看區網模式的 Bambu Lab 印表機：狀態列進度、溫度、風扇、線材、錯誤、機艙鏡頭與唯讀終端機；開啟開發者模式後可暫停、繼續、停止並調整速度、風扇與燈光，且只能透過你指定的程式開始列印，並會固定印表機憑證。
+- **[Handy Printer](https://github.com/fearmikey/HandyPrinter)** — 開源（GPL-3.0）的 Bambu Lab Android 周邊 App，只透過區網運作：SSDP 探索、憑證綁定、即時狀態與 HMS 代碼、控制功能、X1/H2 與 P1/A1 鏡頭、AMS 料槽編輯，以及透過 FTPS 瀏覽、上傳與列印檔案，不需帳號或雲端。
+- **[Bambu Lab Remote File Manager](https://github.com/VanillaNahida/BambuLab-remote-file-manager)** — PyQt6 桌面 App（已在 A1／A1 mini 實測），以雙欄介面透過區網 FTP 瀏覽 Bambu Lab 印表機的儲存空間：上傳檔案與資料夾、下載縮時影片與紀錄檔、批次下載與刪除、重新命名，以 SSDP 與連接埠掃描尋找印表機，並透過 MQTT 查看列印狀態；README 為中文。
+- **[Bambu Companion for Omarchy](https://github.com/thetxeagle/omarchy-bambu-companion)** — 唯讀的 Omarchy 工具列外掛，適用多台連雲端的 Bambu Lab 印表機（不開 LAN Only），透過區網 MQTT 在同一面板顯示進度、預估完成時間、警告與 AMS 線材，並可在支援的機型上透過 RTSPS 開啟機箱即時畫面；已在兩台 H2S 上測試。
+- **[Bambu Monitor (weslocke)](https://github.com/weslocke/Bambu-Monitor)** — 自架的監看與列印紀錄工具，由 Printvault 延伸開發，縮時下載方式取自 bambu-timelapse-sync：在一般雲端模式下透過區網追蹤印表機，每台一張卡片（鏡頭、進度、溫度、AMS 料槽），附隨列印成長的 3D 模型、每次列印的頁面、自動縮時、統計與保養；沒有登入機制，只適合在信任的網路使用。
+- **[PrintPet Kindle](https://github.com/ericwubeta/printpet-kindle)** — 給已越獄 Kindle 電子墨水閱讀器的唯讀 Bambu Lab 列印進度與 AMS 顯示（已在 Kindle KT3 測試）：以 Bambu 帳號登入，最多顯示八台印表機、每頁四台，點選可看單台詳情；AGPL-3.0，以 Go 建置；README 為中文，另有英文版。
 
 ## 橋接與 AI 代理
 
@@ -469,6 +500,8 @@
 - **[PrinterLink](https://github.com/JeremyPappas/printerlink)** — macOS 背景服務，以唯讀區網連線監看每台 Bambu Lab 印表機（狀態、工作、溫度、AMS、以白話說明的 HMS 錯誤），並提供給 Claude Desktop 與 Claude Code 的 MCP 伺服器；暫停、繼續、停止、速度與燈光等指令必須在 Mac 上點選確認對話框後才會送出，也能輸出狀態 `.md`／`.json` 檔。
 - **[3d-printing-skills](https://github.com/himanshusaleria/3d-printing-skills)** — 六個為 Bambu Lab 印表機與 Bambu Studio 打造的 Claude Code 技能，來自真實列印紀錄：依照片與實際 G-code 診斷列印問題、列印前檢查模型、以 Bambu Studio 命令列搭配正確預設切片、可列印設計規則，以及列印日誌；已在搭配 AMS Lite 的 A1 上測試。
 - **[CyberBrick Hardware Library](https://github.com/will-17173/cyberbrick-hardware-library)** — 獨立維護的 Agent Skill，協助在遙控模型、列印支架與外殼中使用 Bambu Lab CyberBrick 零件：含 36 筆的零件索引，以及指向官方 CAD 與規格的來源指南。
+- **[PrintWarden](https://github.com/JMHManagement/printwarden)** — 在自家網路執行的自架控制器（MIT），適用 Bambu Lab A1 與 P1S：以 PIN 保護的網頁儀表板，附鏡頭與 3D 刀具路徑檢視；失敗監看（可選的 Obico 偵測器加上 Claude 檢視鏡頭）只會暫停、絕不取消失敗的列印；Claude 連接器可查看、暫停，或把模型連結切片後開始列印；另有線材追蹤、紀錄與縮時。
+- **[OwO Print](https://github.com/OwO-Workshop/owo-print)** — Apache-2.0 授權、僅限區網的印表機控制工具，給 Apple Silicon Mac 使用，針對處於 LAN Only + 開發者模式的 Bambu Lab H2C：TLS 上的 MQTT 用戶端與 FTPS 上傳器、透過 OrcaSlicer／Bambu Studio 命令列的無介面切片、即時鏡頭與遙測 WebView，以及給程式碼代理的 MCP 伺服器；只接受私有網段位址。
 
 ## 閉源／商業（對照用）
 
