@@ -579,6 +579,7 @@
 - **[Bambu Handy](https://bambulab.com/en/download)** — 官方手機 App。
 - **[MakerWorld](https://makerworld.com)** — 官方模型平台。
 - **[Printer Tools](https://printertools.app/)** — 適用於 iOS、iPadOS、macOS、watchOS 與 Android 的閉源儀表板 App，可監看 Bambu Lab 及其他品牌 3D 印表機：即時列印狀態（層數、剩餘時間、溫度）、即時鏡頭、可將 G-code 或 3MF 送去列印的檔案管理員，並支援同時管理多台印表機。
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — 免費純瀏覽器本機運行的 3D 列印前處理工具（免上傳檔案、免註冊）：可將 MakerWorld 與 Bambu Studio 的多零件 3MF 拆解成 STL／ZIP、為 Bambu Studio 2.7+ 解壓縮 Draco GLB 並修正公釐比例與 Z 軸朝上、估算 AMS 線材與換色沖洗成本，以及依 180 mm 或 256 mm 列印床自動切分 Gridfinity 底板。
 
 ## 相關列表
 

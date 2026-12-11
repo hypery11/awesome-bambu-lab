@@ -579,6 +579,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Bambu Handy](https://bambulab.com/en/download)** — Official mobile app.
 - **[MakerWorld](https://makerworld.com)** — Official model repository.
 - **[Printer Tools](https://printertools.app/)** — Closed-source dashboard app for Bambu Lab and other 3D printers on iOS, iPadOS, macOS, watchOS and Android: live print status (layers, time left, temperatures), live cameras, a file manager that can send G-code or 3MF to print, and support for several printers at once.
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — Free browser-local 3D print prep tools (no file uploads or account): splits multi-part MakerWorld and Bambu Studio 3MF files into STL/ZIP, decodes Draco GLBs with mm/Z-up fixes for Bambu Studio 2.7+, estimates AMS filament and flush-waste cost, and splits Gridfinity baseplates for 180 mm or 256 mm beds.
 
 ## Related lists
 
