@@ -592,6 +592,7 @@
 - **[Bambu Handy](https://bambulab.com/en/download)** — 官方手機 App。
 - **[MakerWorld](https://makerworld.com)** — 官方模型平台。
 - **[Printer Tools](https://printertools.app/)** — 適用於 iOS、iPadOS、macOS、watchOS 與 Android 的閉源儀表板 App，可監看 Bambu Lab 及其他品牌 3D 印表機：即時列印狀態（層數、剩餘時間、溫度）、即時鏡頭、可將 G-code 或 3MF 送去列印的檔案管理員，並支援同時管理多台印表機。
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — 給 Blender 5.2 的免費 MCP 伺服器與代理技能，讓程式代理以公釐為單位建模、算圖並檢查可列印零件：3D 列印生產關卡（流形幾何、壁厚、尺寸範圍）、匯出 STL 與 glTF，並附一支依 H3C 成型空間擺放零件的腳本。以 PolyForm Shield 1.0.0 公開原始碼（source-available），並非開源。
 
 ## 相關列表
 

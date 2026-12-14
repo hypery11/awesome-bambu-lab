@@ -592,6 +592,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Bambu Handy](https://bambulab.com/en/download)** — Official mobile app.
 - **[MakerWorld](https://makerworld.com)** — Official model repository.
 - **[Printer Tools](https://printertools.app/)** — Closed-source dashboard app for Bambu Lab and other 3D printers on iOS, iPadOS, macOS, watchOS and Android: live print status (layers, time left, temperatures), live cameras, a file manager that can send G-code or 3MF to print, and support for several printers at once.
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — Free MCP server and agent skill for Blender 5.2 that lets a coding agent model, render and check printable parts in millimeters, with a 3D-print gate (manifold geometry, wall thickness, bounds), STL and glTF export, and a script that packs a part for the H3C build volume. Source-available under PolyForm Shield 1.0.0, not open source.
 
 ## Related lists
 
