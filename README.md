@@ -278,6 +278,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[OrcaSlicer-bambulab](https://github.com/FULU-Foundation/OrcaSlicer-bambulab)** — OrcaSlicer variant focused on Bambu printers.
 - **[OrcaStudio](https://github.com/jarczakpawel/OrcaStudio)** — Bambu Studio fork with OrcaSlicer changes.
 - **[bambulab-studio-orca-slicer-presets](https://github.com/DRIgnazGortngschirl/bambulab-studio-orca-slicer-presets)** — Community presets collection.
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — Open-source (MIT) filament presets for Bambu Studio, OrcaSlicer, PrusaSlicer, and Cura plus a 61-grade JSON and CSV specification dataset.
 - **[Bambu_CustomGCode](https://github.com/eukatree/Bambu_CustomGCode)** — Custom G-code for Bambu Studio.
 - **[Filament_Calibration_Wizard](https://github.com/Django1982/Filament_Calibration_Wizard)** — Filament calibration helper for Orca and Bambu Studio.
 - **[Bricklayers](https://github.com/TengerTechnologies/Bricklayers)** — Brick-layer post-processing script.

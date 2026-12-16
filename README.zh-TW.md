@@ -278,6 +278,7 @@
 - **[OrcaSlicer-bambulab](https://github.com/FULU-Foundation/OrcaSlicer-bambulab)** — 聚焦 Bambu 的 OrcaSlicer 版本。
 - **[OrcaStudio](https://github.com/jarczakpawel/OrcaStudio)** — 合入 OrcaSlicer 改動的 Bambu Studio 分支。
 - **[bambulab-studio-orca-slicer-presets](https://github.com/DRIgnazGortngschirl/bambulab-studio-orca-slicer-presets)** — 社群設定檔集合。
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — 開源（MIT）線材預設檔，涵蓋 Bambu Studio、OrcaSlicer、PrusaSlicer 與 Cura，並附 61 種規格的 JSON／CSV 資料集。
 - **[Bambu_CustomGCode](https://github.com/eukatree/Bambu_CustomGCode)** — 自訂 G-code。
 - **[Filament_Calibration_Wizard](https://github.com/Django1982/Filament_Calibration_Wizard)** — 線材校正精靈。
 - **[Bricklayers](https://github.com/TengerTechnologies/Bricklayers)** — 磚式層疊後處理腳本。
