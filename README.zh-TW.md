@@ -2,7 +2,7 @@
 
 ![Awesome Bambu Lab](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-461-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--18-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-466-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--18-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -30,20 +30,25 @@
 
 2026-12-12 至 2026-12-18 新增的條目（依 git 紀錄整理）。
 
+- **[@flatsolid/svg-to-mesh](https://github.com/FlatSolid/svg-to-mesh)** — MIT 授權的 TypeScript 函式庫，可在瀏覽器與 Node.js 執行，把 SVG 路徑轉成經驗證為水密的二進位 STL 與多色 3MF（浮雕模式，或用於正面朝下貼著列印板列印的齊平嵌花），供 Bambu Studio AMS 與 PrusaSlicer 使用；檔案都在本機處理。 _（切片、設定檔與 G-code）_
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — MIT 授權的 NOVTAU 線材預設檔：8 種線材可直接匯入 Bambu Studio 與 OrcaSlicer 的 JSON 預設檔，適用 Bambu Lab 印表機（A1 mini、A1、P1P、P1S、X1、X1 Carbon、X1E、H2D），另附 PrusaSlicer 與 Cura 設定檔，以及 61 種線材規格的 JSON 與 CSV 資料集。 _（切片、設定檔與 G-code）_
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — 免費、在瀏覽器本機執行的 3D 列印前處理工具（閉源；免上傳檔案、免註冊）：可將 MakerWorld 與 Bambu Studio 的多零件 3MF 拆成 STL／ZIP、為 Bambu Studio 2.7+ 解碼 Draco GLB 並修正公釐比例與 Z 軸朝上、估算 AMS 線材與換色沖洗成本，以及依 180 mm 或 256 mm 列印床切分 Gridfinity 底板。 _（閉源／商業（對照用））_
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — 給 Blender 5.2 用的免費 MCP 伺服器與代理技能，讓程式代理以公釐為單位建模、算圖並檢查可列印零件：附 3D 列印檢查（流形幾何、壁厚、尺寸範圍）、匯出 STL 與 glTF，以及一支為 Bambu Lab H3C 成型空間準備並擺放零件的腳本。以 PolyForm Shield 1.0.0 公開原始碼（source-available），並非開源。 _（閉源／商業（對照用））_
+- **[SVGtoFab](https://svgtofab.com/)** — 閉源的瀏覽器工具，用來準備要在 Bambu Studio 多色列印的 SVG 圖稿：匯出前會展開筆畫、去除顏色之間的重疊、依噴嘴尺寸檢查過細的字樣並分配線材槽。單色 STL 與 DXF 匯出免費；多色 3MF 匯出需按檔付費。 _（閉源／商業（對照用））_
 - **[bambu-js](https://github.com/AndrewLemons/bambu-js)** — TypeScript/JavaScript 函式庫（Node.js，MIT），用來透過區域網路控制並與 Bambu Lab 3D 列印機互動。_（區網模式、API 與函式庫）_
 - **[BambuKit](https://github.com/mthole/BambuKit)** — Swift 6 套件（MIT），提供 Bambu Lab H2C 區域網路遙測、線材追蹤、事件與指令支援，供 Clawprint Server 使用。_（區網模式、API 與函式庫）_
 - **[ha-bambulab-cards](https://github.com/greghesp/ha-bambulab-cards)** — 搭配 `ha-bambulab` Home Assistant 整合使用的專屬 Lovelace 卡片組（TypeScript）。_（Home Assistant 與自動化）_
 - **[Bambu Lab Fleet Studio](https://github.com/everyday3d/bambu-fleet-studio)** — 卡片式 Home Assistant Lovelace 儀表板與自訂卡片（MIT，HACS），具備對應機型圖示、即時鏡頭畫面、條件式 AMS 面板與多機管理。_（Home Assistant 與自動化）_
 - **[Filament stock (Home Assistant)](https://github.com/mwevromans/filament-stock)** — Home Assistant 整合與儀表板卡片（MIT，HACS），自動從 Bambu Lab AMS 同步線材庫存，並追蹤未開封、使用中與已訂購的線軸。_（Home Assistant 與自動化）_
+
+<details>
+<summary>本週另外新增 64 條</summary>
+
 - **[Bambu X2D Quiet Vibration Calibration (No Skip)](https://github.com/Brakedirt/Bambu-X2D-Quiet-Vibration-Calibration-No-Skip-)** — 切片／G-code 修改方案，在 Bambu Lab X2D 上還原早期較安靜的震動校準流程，不關閉輸入整形也不跳過震動掃描。_（切片、設定檔與 G-code）_
 - **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-debian)** — GitHub Actions 打包流程（MIT），從上游原始碼建置原生 Debian 13 `.deb` 套件的 Bambu Studio。_（切片、設定檔與 G-code）_
 - **[Filamend](https://github.com/filamend/filamend)** — 針對 Bambu Lab H3C 的 Bambu Studio 設定檔產生器（Python，AGPL-3.0），依線材與列印風格對照表自動生成。_（切片、設定檔與 G-code）_
 - **[Parsec](https://github.com/matdemers1/parsec)** — 自架大型多零件 Bambu Lab 列印專案追蹤工具（TypeScript，AGPL-3.0），管理列印盤、切片、佇列與區網／雲端列印機狀態。_（列印農場與佇列）_
 - **[LUPZN SpoolCore](https://github.com/lupzn/spoolcore)** — 建立於 Spoolman 之上的自架線材庫存管理系統（MIT），依 AMS 槽位自動記錄每次列印用量，並支援用手機讀取 Bambu Lab 線軸 NFC 標籤。_（線材、AMS 與 RFID）_
-
-<details>
-<summary>本週另外新增 59 條</summary>
-
 - **[SpoolTag](https://github.com/iboros445/spooltag)** — Android 應用程式（Kotlin，GPL-3.0），可將 Bambu Lab 線材 RFID 標籤資料寫入空白 CUID MIFARE Classic 1K 貼紙，讓 AMS／AMS Lite 辨識第三方線軸。_（線材、AMS 與 RFID）_
 - **[h3c-p3c-ams-slot-rules](https://github.com/yingjieapple2026-tech/h3c-p3c-ams-slot-rules)** — 機器可讀的 JSON 槽位拓撲、JavaScript 驗證規則、單元測試與 2026 Swaptek 基準資料（MIT），整理 Bambu Lab H3C（AMS 3H）與 P3C（AMS 3P）實體線材槽位規則。_（線材、AMS 與 RFID）_
 - **[Clawprint Server](https://github.com/mthole/clawprint-server)** — Docker 化 Linux 伺服器（Swift，MIT），讓 Bambu Lab H2C 維持純區網模式同時提供原生 iPhone 監控、即時動態、推播警示，以及供瀏覽器與 Home Assistant 使用的共享鏡頭串流。_（儀表板、螢幕與 App）_
@@ -361,6 +366,8 @@
 - **[Bambu X2D Quiet Vibration Calibration (No Skip)](https://github.com/Brakedirt/Bambu-X2D-Quiet-Vibration-Calibration-No-Skip-)** — 切片／G-code 修改方案，在 Bambu Lab X2D 上還原早期較安靜的震動校準流程，不關閉輸入整形也不跳過震動掃描。
 - **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-debian)** — GitHub Actions 打包流程（MIT），從上游原始碼建置原生 Debian 13 `.deb` 套件的 Bambu Studio。
 - **[Filamend](https://github.com/filamend/filamend)** — 針對 Bambu Lab H3C 的 Bambu Studio 設定檔產生器（Python，AGPL-3.0），依線材與列印風格對照表自動生成。
+- **[@flatsolid/svg-to-mesh](https://github.com/FlatSolid/svg-to-mesh)** — MIT 授權的 TypeScript 函式庫，可在瀏覽器與 Node.js 執行，把 SVG 路徑轉成經驗證為水密的二進位 STL 與多色 3MF（浮雕模式，或用於正面朝下貼著列印板列印的齊平嵌花），供 Bambu Studio AMS 與 PrusaSlicer 使用；檔案都在本機處理。
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — MIT 授權的 NOVTAU 線材預設檔：8 種線材可直接匯入 Bambu Studio 與 OrcaSlicer 的 JSON 預設檔，適用 Bambu Lab 印表機（A1 mini、A1、P1P、P1S、X1、X1 Carbon、X1E、H2D），另附 PrusaSlicer 與 Cura 設定檔，以及 61 種線材規格的 JSON 與 CSV 資料集。
 
 ## 列印農場與佇列
 
@@ -637,6 +644,9 @@
 - **[Bambu Handy](https://bambulab.com/en/download)** — 官方手機 App。
 - **[MakerWorld](https://makerworld.com)** — 官方模型平台。
 - **[Printer Tools](https://printertools.app/)** — 適用於 iOS、iPadOS、macOS、watchOS 與 Android 的閉源儀表板 App，可監看 Bambu Lab 及其他品牌 3D 印表機：即時列印狀態（層數、剩餘時間、溫度）、即時鏡頭、可將 G-code 或 3MF 送去列印的檔案管理員，並支援同時管理多台印表機。
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — 免費、在瀏覽器本機執行的 3D 列印前處理工具（閉源；免上傳檔案、免註冊）：可將 MakerWorld 與 Bambu Studio 的多零件 3MF 拆成 STL／ZIP、為 Bambu Studio 2.7+ 解碼 Draco GLB 並修正公釐比例與 Z 軸朝上、估算 AMS 線材與換色沖洗成本，以及依 180 mm 或 256 mm 列印床切分 Gridfinity 底板。
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — 給 Blender 5.2 用的免費 MCP 伺服器與代理技能，讓程式代理以公釐為單位建模、算圖並檢查可列印零件：附 3D 列印檢查（流形幾何、壁厚、尺寸範圍）、匯出 STL 與 glTF，以及一支為 Bambu Lab H3C 成型空間準備並擺放零件的腳本。以 PolyForm Shield 1.0.0 公開原始碼（source-available），並非開源。
+- **[SVGtoFab](https://svgtofab.com/)** — 閉源的瀏覽器工具，用來準備要在 Bambu Studio 多色列印的 SVG 圖稿：匯出前會展開筆畫、去除顏色之間的重疊、依噴嘴尺寸檢查過細的字樣並分配線材槽。單色 STL 與 DXF 匯出免費；多色 3MF 匯出需按檔付費。
 
 ## 相關列表
 

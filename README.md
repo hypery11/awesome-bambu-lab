@@ -2,7 +2,7 @@
 
 ![Awesome Bambu Lab](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-461-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--18-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-466-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--18-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -30,20 +30,25 @@ The projects people actually share. Everything below is the map around them, not
 
 Added between 2026-12-12 and 2026-12-18 (derived from git history).
 
+- **[@flatsolid/svg-to-mesh](https://github.com/FlatSolid/svg-to-mesh)** — MIT-licensed TypeScript library for browsers and Node.js that turns SVG paths into verified watertight binary STL and multi-colour 3MF files (raised relief, or flush face-down inlays for printing face down on the build plate) for Bambu Studio AMS and PrusaSlicer; files are processed locally. _(Slicers, profiles & G-code)_
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — MIT-licensed NOVTAU filament presets: importable Bambu Studio and OrcaSlicer JSON presets for 8 grades targeting Bambu Lab printers (A1 mini, A1, P1P, P1S, X1, X1 Carbon, X1E, H2D), plus PrusaSlicer and Cura profiles and a 61-grade JSON and CSV specification dataset. _(Slicers, profiles & G-code)_
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — Free browser-local 3D print prep tools (closed source; no file uploads or account): splits multi-part MakerWorld and Bambu Studio 3MF files into STL/ZIP, decodes Draco GLBs with mm/Z-up fixes for Bambu Studio 2.7+, estimates AMS filament and flush-waste cost, and splits Gridfinity baseplates for 180 mm or 256 mm beds. _(Closed-source / commercial (for reference))_
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — Free MCP server and agent skill for Blender 5.2 that lets a coding agent model, render and check printable parts in millimetres, with a 3D-print gate (manifold geometry, wall thickness, bounds), STL and glTF export, and a script that prepares and packs a part for the Bambu Lab H3C build volume. Source-available under PolyForm Shield 1.0.0, not open source. _(Closed-source / commercial (for reference))_
+- **[SVGtoFab](https://svgtofab.com/)** — Closed-source browser tool that prepares SVG artwork for multi-colour printing in Bambu Studio: expands strokes, removes overlaps between colours, checks thin lettering against your nozzle size and assigns filament slots before exporting. Single-colour STL and DXF exports are free; multi-colour 3MF export is paid per file. _(Closed-source / commercial (for reference))_
 - **[bambu-js](https://github.com/AndrewLemons/bambu-js)** — TypeScript/JavaScript library (Node.js, MIT) to control and interact with Bambu Lab 3D printers over the local network. _(LAN mode, APIs & libraries)_
 - **[BambuKit](https://github.com/mthole/BambuKit)** — Swift 6 package (MIT) for local Bambu Lab H2C printer telemetry, filament tracking, events and commands, used by Clawprint Server. _(LAN mode, APIs & libraries)_
 - **[ha-bambulab-cards](https://github.com/greghesp/ha-bambulab-cards)** — Companion Lovelace cards (TypeScript) for the `ha-bambulab` Home Assistant integration. _(Home Assistant & automation)_
 - **[Bambu Lab Fleet Studio](https://github.com/everyday3d/bambu-fleet-studio)** — Card-based Home Assistant Lovelace dashboard and custom cards (MIT, HACS) with model-accurate printer art, live camera feeds, conditional AMS deck and fleet management. _(Home Assistant & automation)_
 - **[Filament stock (Home Assistant)](https://github.com/mwevromans/filament-stock)** — Home Assistant integration and dashboard card (MIT, HACS) that syncs filament stock from a Bambu Lab AMS and tracks sealed, open and on-order spools. _(Home Assistant & automation)_
+
+<details>
+<summary>64 more added this week</summary>
+
 - **[Bambu X2D Quiet Vibration Calibration (No Skip)](https://github.com/Brakedirt/Bambu-X2D-Quiet-Vibration-Calibration-No-Skip-)** — Slicer/G-code modification restoring the earlier quieter vibration calibration routine on the Bambu Lab X2D without disabling input shaping or skipping the vibration sweep. _(Slicers, profiles & G-code)_
 - **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-debian)** — GitHub Actions packaging workflow (MIT) that builds Bambu Studio from upstream source into native Debian 13 `.deb` packages. _(Slicers, profiles & G-code)_
 - **[Filamend](https://github.com/filamend/filamend)** — Bambu Studio presets for the Bambu Lab H3C (Python, AGPL-3.0), generated from filament and print-style tables. _(Slicers, profiles & G-code)_
 - **[Parsec](https://github.com/matdemers1/parsec)** — Self-hosted print tracker (TypeScript, AGPL-3.0) for large multi-part Bambu Lab builds, tracking plates, slicing, queues and LAN/cloud printer status. _(Print farms & queues)_
 - **[LUPZN SpoolCore](https://github.com/lupzn/spoolcore)** — Self-hosted filament inventory (MIT) built on top of Spoolman that books print usage per AMS slot and reads Bambu Lab spool NFC tags from a phone. _(Filament, AMS & RFID)_
-
-<details>
-<summary>59 more added this week</summary>
-
 - **[SpoolTag](https://github.com/iboros445/spooltag)** — Android app (Kotlin, GPL-3.0) for writing Bambu Lab filament RFID tag dumps onto blank CUID MIFARE Classic 1K stickers so an AMS or AMS Lite recognizes third-party spools. _(Filament, AMS & RFID)_
 - **[h3c-p3c-ams-slot-rules](https://github.com/yingjieapple2026-tech/h3c-p3c-ams-slot-rules)** — Machine-readable JSON bay topology, JavaScript validation rules, unit tests and 2026 Swaptek benchmarks (MIT) comparing Bambu Lab H3C (AMS 3H) and P3C (AMS 3P) physical filament slot rules. _(Filament, AMS & RFID)_
 - **[Clawprint Server](https://github.com/mthole/clawprint-server)** — Dockerized Linux server (Swift, MIT) for keeping a Bambu Lab H2C in LAN-only mode with native iPhone monitoring, Live Activities, push alerts and shared camera feeds for browser and Home Assistant dashboards. _(Dashboards, displays & apps)_
@@ -361,6 +366,8 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Bambu X2D Quiet Vibration Calibration (No Skip)](https://github.com/Brakedirt/Bambu-X2D-Quiet-Vibration-Calibration-No-Skip-)** — Slicer/G-code modification restoring the earlier quieter vibration calibration routine on the Bambu Lab X2D without disabling input shaping or skipping the vibration sweep.
 - **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-debian)** — GitHub Actions packaging workflow (MIT) that builds Bambu Studio from upstream source into native Debian 13 `.deb` packages.
 - **[Filamend](https://github.com/filamend/filamend)** — Bambu Studio presets for the Bambu Lab H3C (Python, AGPL-3.0), generated from filament and print-style tables.
+- **[@flatsolid/svg-to-mesh](https://github.com/FlatSolid/svg-to-mesh)** — MIT-licensed TypeScript library for browsers and Node.js that turns SVG paths into verified watertight binary STL and multi-colour 3MF files (raised relief, or flush face-down inlays for printing face down on the build plate) for Bambu Studio AMS and PrusaSlicer; files are processed locally.
+- **[novtau-filament-profiles](https://github.com/JongLeeP/novtau-filament-profiles)** — MIT-licensed NOVTAU filament presets: importable Bambu Studio and OrcaSlicer JSON presets for 8 grades targeting Bambu Lab printers (A1 mini, A1, P1P, P1S, X1, X1 Carbon, X1E, H2D), plus PrusaSlicer and Cura profiles and a 61-grade JSON and CSV specification dataset.
 
 ## Print farms & queues
 
@@ -637,6 +644,9 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Bambu Handy](https://bambulab.com/en/download)** — Official mobile app.
 - **[MakerWorld](https://makerworld.com)** — Official model repository.
 - **[Printer Tools](https://printertools.app/)** — Closed-source dashboard app for Bambu Lab and other 3D printers on iOS, iPadOS, macOS, watchOS and Android: live print status (layers, time left, temperatures), live cameras, a file manager that can send G-code or 3MF to print, and support for several printers at once.
+- **[SliceDock](https://slicedock.com/3mf-to-stl/)** — Free browser-local 3D print prep tools (closed source; no file uploads or account): splits multi-part MakerWorld and Bambu Studio 3MF files into STL/ZIP, decodes Draco GLBs with mm/Z-up fixes for Bambu Studio 2.7+, estimates AMS filament and flush-waste cost, and splits Gridfinity baseplates for 180 mm or 256 mm beds.
+- **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — Free MCP server and agent skill for Blender 5.2 that lets a coding agent model, render and check printable parts in millimetres, with a 3D-print gate (manifold geometry, wall thickness, bounds), STL and glTF export, and a script that prepares and packs a part for the Bambu Lab H3C build volume. Source-available under PolyForm Shield 1.0.0, not open source.
+- **[SVGtoFab](https://svgtofab.com/)** — Closed-source browser tool that prepares SVG artwork for multi-colour printing in Bambu Studio: expands strokes, removes overlaps between colours, checks thin lettering against your nozzle size and assigns filament slots before exporting. Single-colour STL and DXF exports are free; multi-colour 3MF export is paid per file.
 
 ## Related lists
 
