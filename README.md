@@ -585,6 +585,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[NozzleCast](https://github.com/hibikipr/NozzleCast)** — Local-first iOS and iPadOS companion app (MIT) for Bambuddy, talking directly to your own self-hosted Bambuddy server with no external backend.
 - **[PlateShelf](https://github.com/Schnuecks/plateshelf)** — Self-hosted Docker archive for 3D prints (Python, AGPL-3.0) that reads sliced files from Bambu Studio, OrcaSlicer, PrusaSlicer, and Cura (plates, print time, filament, costs, 3D toolpath preview) and imports directly from Bambu Lab, Prusa, Klipper, and OctoPrint printers with print history and stats.
 - **[BambuMonitorPro](https://github.com/daxiaamu/BambuMonitorPro)** — Android landscape touchscreen dashboard (Android 8.0+, no root required; README in Chinese, no license file) that repurposes an old phone or tablet into a local-LAN control panel for Bambu Lab printers: print progress, temperatures, fans, AMS management, SD card printing, plus Mi Home / Home Assistant sensors and front-camera wake.
+- **[Thingport](https://github.com/Thingport/Thingport)** — Self-hosted Docker library for 3D print models (TypeScript, AGPL-3.0) that imports models from MakerWorld with their print profiles, keeps MakerWorld collections in sync, opens 3MF files as adapted copies in Bambu Studio, OrcaSlicer and other slicers, and publishes your own models to MakerWorld.
 
 ## Bridges & AI agents
 

@@ -585,6 +585,7 @@
 - **[NozzleCast](https://github.com/hibikipr/NozzleCast)** — 區域網路優先的 Bambuddy iOS／iPadOS 隨行 App（MIT），直接連線至自架 Bambuddy 伺服器，無需任何外部後端。
 - **[PlateShelf](https://github.com/Schnuecks/plateshelf)** — 自架 Docker 3D 列印檔案庫（Python，AGPL-3.0），讀取 Bambu Studio、OrcaSlicer、PrusaSlicer 與 Cura 切片檔（板面、列印時間、耗材、成本與 3D 路徑預覽），並可直接從 Bambu Lab、Prusa、Klipper 與 OctoPrint 印表機匯入列印歷史與統計。
 - **[BambuMonitorPro](https://github.com/daxiaamu/BambuMonitorPro)** — Android 橫屏觸控面板 App（Android 8.0 以上，無需 Root；README 為中文，未附授權檔），把舊手機或平板變成 Bambu Lab 印表機的區網控制面板：檢視列印進度、調整溫度與風扇、管理 AMS 與記憶卡列印，並支援接入米家／Home Assistant 感測器與前鏡頭喚醒。
+- **[Thingport](https://github.com/Thingport/Thingport)** — Self-hosted Docker library for 3D print models (TypeScript, AGPL-3.0) that imports models from MakerWorld with their print profiles, keeps MakerWorld collections in sync, opens 3MF files as adapted copies in Bambu Studio, OrcaSlicer and other slicers, and publishes your own models to MakerWorld.
 
 ## 橋接與 AI 代理
 
