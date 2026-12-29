@@ -2,7 +2,7 @@
 
 ![Awesome Bambu Lab](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-495-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--28-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-500-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -28,37 +28,37 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-12-22 and 2026-12-28 (derived from git history).
+Added between 2026-12-23 and 2026-12-29 (derived from git history).
 
 - **[bambu-discovery-relay](https://github.com/theatrus/bambu-discovery-relay)** — Small Rust relay (Apache-2.0) for a router or any host on both networks that rebroadcasts Bambu Lab printer announcements (UDP 2021), so Bambu Studio, OrcaSlicer and Bambu Handy can find printers on a separate VLAN. _(LAN mode, APIs & libraries)_
 - **[Bambu Beacon](https://github.com/georgievKristiyan/bambu-beacon)** — Repeats the printer's local discovery broadcast on your Linux computer (Python or Docker, MIT) so Bambu Lab printers on another subnet or VLAN show up in Bambu Studio; Studio then connects directly and no print traffic passes through it. _(LAN mode, APIs & libraries)_
 - **[3D Printer Card](https://github.com/juju35/ha-3d-printer-card)** — Lovelace cards for Home Assistant (MIT) that show and control Bambu Lab, Klipper, OctoPrint, PrusaLink, Creality and other printers through the integrations you already use: preview or live camera, progress, temperatures, AMS spools, job cost and pause/resume/stop. _(Home Assistant & automation)_
 - **[Bambu P1 offline update outside China](https://github.com/blackjw1212/bambu-p1-offline-update-outside-china)** — Guide and Node.js script (MIT, Traditional Chinese with an English summary) for updating a China-domestic P1 printer from outside mainland China with Bambu Lab's own signed firmware, without an account or leaving LAN-only mode; tested on one P1S. _(Firmware & hardware mods)_
-- **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-deb)** — GitHub Actions packaging workflow (MIT) that builds Bambu Studio from upstream source into native Debian 13 `.deb` packages. _(Slicers, profiles & G-code)_
-- **[3D-Printed Lenticular Sheet](https://github.com/nosy-b/3d-printed-lenticular)** — STL and Bambu Studio process and filament presets (for a Bambu Lab A1 Mini with a 0.8 mm nozzle and dried clear PETG) to 3D-print a glasses-free 3D lenticular lens sheet in two layers; no license file. _(Slicers, profiles & G-code)_
-- **[bambu-3mf](https://github.com/robwiss/bambu-3mf)** — CLI tools and agent skill (AGPL-3.0) for building, editing, inspecting, verifying and extracting Bambu Studio project `.3mf` files from a Bambu-saved template, replacing only geometry and changed settings so printer, filament, per-object settings, modifiers and painting are preserved. _(Slicers, profiles & G-code)_
-- **[Platewright Studio](https://github.com/OnQuill/Platewright-Studio)** — Windows desktop app that opens editable `.3mf` projects from MakerWorld / Bambu Studio, OrcaSlicer and PrusaSlicer and converts them for Snapmaker U1 and Flashforge Creator 5, AD5X and Adventurer 5M printers, test-slicing in the target slicer before saving; no license file. _(Slicers, profiles & G-code)_
 - **[Katana](https://github.com/portlandhodl/katana)** — Early native Linux slicer for the X1 Carbon (Rust, no license file) that slices STL and 3MF with the OrcaSlicer engine, previews G-code in 3D and prints over the local network without a cloud account, with AMS slot selection and a live camera view. _(Slicers, profiles & G-code)_
-
-<details>
-<summary>16 more added this week</summary>
-
 - **[threemf](https://github.com/guanchzhou/threemf)** — Quick Look plugin for macOS (Swift, MIT) that previews `.3mf`, `.stl` and `.gcode` files in Finder: embedded thumbnails, an interactive 3D view, and a toolpath preview with layer scrubber for sliced Bambu/Orca plates, plus an optional CLI. _(Slicers, profiles & G-code)_
 - **[Non-planar OrcaSlicer plugin](https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin)** — Slicing-pipeline plugin (Python, AGPL-3.0) that adds non-planar printing to stock OrcaSlicer 2.5+: curved tops, tilted, conical and helical layers, and support-free overhangs, checked against your print head's measured clearance; includes a Bambu Lab A1 guide. _(Slicers, profiles & G-code)_
 - **[h2c-preload](https://github.com/SK360/h2c-preload)** — Experimental Bambu Studio post-processing script (Python, MIT) for the H2C that loads every right-side Vortek hotend during startup, so the first use of each colour mid-print is a quick swap; it uses undocumented commands copied from the stock G-code. _(Slicers, profiles & G-code)_
 - **[PlateTemps](https://github.com/halfdome/PlateTemps)** — Native macOS utility (Swift, MIT, preview release) for editing build plate temperatures across Bambu Studio filament presets in one table, with default comparisons, backups and restore; it changes Bambu Studio's own preset files. _(Slicers, profiles & G-code)_
+
+<details>
+<summary>16 more added this week</summary>
+
 - **[BlobGuard](https://github.com/FrittenFritz/blobguard)** — Browser tool (MIT, beta) that adds timed nozzle cleanings to an already sliced `.gcode.3mf` for Bambu Lab printers, handling one or two nozzles; files stay on your device. The author advises supervising the first cleaning. _(Slicers, profiles & G-code)_
 - **[bambu-filament-preset](https://github.com/OMGitsLone/bambu-filament-preset)** — Agent Skill (Python, MIT) for Claude, ChatGPT / Codex and Gemini that creates and installs custom user filament presets into Bambu Studio on macOS, Windows and Linux, with tuned catalogs for 16 filament brands grounded in Bambu Studio's built-in base profiles, plus color swatches. _(Slicers, profiles & G-code)_
+- **[MeshLib Repair for Bambu Studio](https://github.com/Guyanonymous-x/BambuStudio-MeshLib-Repair)** — Unofficial Windows add-on (AGPL-3.0) that adds MeshLib-based repair of broken STL and 3MF models to Bambu Studio's right-click menu: automatic repair, or a full scan listing every fault. _(Slicers, profiles & G-code)_
 - **[etsy-to-bambuddy](https://github.com/JoooostB/etsy-to-bambuddy)** — Small self-hosted Go service (MIT) that puts paid, unshipped Etsy orders on the Bambuddy print queue; it only reads orders from Etsy, does not store buyer details, and jobs wait for a manual start by default. _(Print farms & queues)_
 - **[AMS Tag Writer](https://github.com/VolksRat71/bambu-ams-tag-ui)** — Step-by-step guide and Mac app (MIT, Apple silicon) for writing RFID tags with a Proxmark3 Easy so an AMS recognizes the type and color of third-party spools; it writes copies of existing Bambu tags, so custom colors are not possible. Tested on a P1S with one AMS. _(Filament, AMS & RFID)_
 - **[Spoolwatch](https://github.com/aaravghub/spoolwatch)** — Print failure detection (MIT) using the printer's own chamber camera: on CoreXY models it compares frames with the job's G-code footprint and can pause the print, and an ONNX classifier scores every model's frames for spaghetti; runs as a Home Assistant add-on, in Docker or with Python. _(Camera & timelapse)_
-- **[BambuMonitorPro](https://github.com/daxiaamu/BambuMonitorPro)** — Android landscape touchscreen dashboard (Android 8.0+, no root required; README in Chinese, no license file) that repurposes an old phone or tablet into a local-LAN control panel for Bambu Lab printers: print progress, temperatures, fans, AMS management, SD card printing, plus Mi Home / Home Assistant sensors and front-camera wake. _(Dashboards, displays & apps)_
+- **[Porthole for Bambu](https://github.com/byassin/porthole-for-bambu)** — Floating desktop widgets for Windows and Mac (MIT) that show a Bambu Lab printer's live camera with print progress, temperatures and AMS, talking straight to the printer on your network with no cloud or account. _(Camera & timelapse)_
 - **[bambulab_metrics_exporter](https://github.com/TheBlackBush/bambulab_metrics_exporter)** — Read-only Prometheus exporter (Python, GPL-3.0, Docker) that reads printer status over the local network or Bambu Cloud, including temperatures, AMS filament and errors, with a ready-made Grafana dashboard. _(Dashboards, displays & apps)_
 - **[itzStats](https://github.com/Wambo-20/itzstats)** — Local 3D-print statistics for Bambu Lab printers (Go, GPL-3.0; German README): print time, jobs, success rate and estimated filament use, plus streaks, medals and yearly recaps. Records on Windows or from an always-on Home Assistant / NAS install, Raspberry Pi or old Android phone; no cloud or account. Beta. _(Dashboards, displays & apps)_
 - **[BambuStatus](https://github.com/balse64/BambuStatus)** — Native Rust and GTK 4 monitor (GPL-3.0) for Bambu Lab printers on KDE Plasma and Wayland: print progress and temperatures in a window, remaining time on the tray icon; English, German, French, Italian and Spanish UI. _(Dashboards, displays & apps)_
+- **[Bambu Monitor (e-ink)](https://github.com/TheFilipcom4607/bambu-monitor)** — CircuitPython desk monitor on a Waveshare 2.13" e-Paper and Seeed XIAO ESP32-S3 that reads the printer's local MQTT feed (no cloud) and shows state, progress, time left, layers, temperatures and the active AMS slot; no license file. _(Dashboards, displays & apps)_
+- **[Bambu Status](https://github.com/Tiwas/bambu-status)** — Lightweight native Windows system-tray monitor (Rust + Win32 + Direct2D, MIT) showing live telemetry for one or more Bambu Lab printers over LAN or cloud without keeping Bambu Studio open. _(Dashboards, displays & apps)_
 - **[Homebridge Bambu Lab](https://github.com/trinityhades/homebridge-bambu-lab)** — Homebridge plugin (TypeScript, Apache-2.0) that brings one or more Bambu Lab printers into Apple Home over local MQTT: chamber light, optional pause/resume switch, print speed slider and camera with HomeKit Secure Video support. _(Bridges & AI agents)_
 - **[Bambu Lab MCP Server (synman)](https://github.com/synman/bambu-mcp)** — MCP server (Python, no license file) built on bambu-printer-manager that lets AI agents monitor and control Bambu Lab printers over the LAN, with a REST API and live camera streams from the same process; state-changing tools refuse to run unless called with explicit user permission. _(Bridges & AI agents)_
 - **[Bambu Studio connector for Claude](https://github.com/Gurkenglas1/bambu-studio-connector)** — Unofficial local MCP server (Python, MIT, beta) that lets Claude slice 3D models with your own Bambu Studio, check your Bambu Lab printer and, if you allow it, start prints. _(Bridges & AI agents)_
+- **[bambu-3mf (Claude Code skill)](https://github.com/woolimi/bambu-3mf)** — Claude Code skill that turns STL parts into ready-to-print Bambu Studio `.3mf` projects for any Bambu Lab printer, choosing settings per part and using Bambu Studio's own command line to write, check and slice each project with print time, weight and cost. _(Bridges & AI agents)_
 
 </details>
 
@@ -335,6 +335,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[PlateTemps](https://github.com/halfdome/PlateTemps)** — Native macOS utility (Swift, MIT, preview release) for editing build plate temperatures across Bambu Studio filament presets in one table, with default comparisons, backups and restore; it changes Bambu Studio's own preset files.
 - **[BlobGuard](https://github.com/FrittenFritz/blobguard)** — Browser tool (MIT, beta) that adds timed nozzle cleanings to an already sliced `.gcode.3mf` for Bambu Lab printers, handling one or two nozzles; files stay on your device. The author advises supervising the first cleaning.
 - **[bambu-filament-preset](https://github.com/OMGitsLone/bambu-filament-preset)** — Agent Skill (Python, MIT) for Claude, ChatGPT / Codex and Gemini that creates and installs custom user filament presets into Bambu Studio on macOS, Windows and Linux, with tuned catalogs for 16 filament brands grounded in Bambu Studio's built-in base profiles, plus color swatches.
+- **[MeshLib Repair for Bambu Studio](https://github.com/Guyanonymous-x/BambuStudio-MeshLib-Repair)** — Unofficial Windows add-on (AGPL-3.0) that adds MeshLib-based repair of broken STL and 3MF models to Bambu Studio's right-click menu: automatic repair, or a full scan listing every fault.
 
 ## Print farms & queues
 
@@ -456,6 +457,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Bambu Lab printers → UniFi Protect](https://github.com/MrWoot11/bambu-unifi-protect-kit)** — Docker kit (go2rtc + ONVIF) that adds each Bambu Lab printer's built-in camera to UniFi Protect as a third-party camera, with the live print status (progress, layer, time left, paused, idle, offline) burned into the picture; needs LAN Only Liveview and one spare IP per printer, no Home Assistant or cloud.
 - **[Printcam](https://github.com/Transfo1919/printcam)** — Raspberry Pi Zero 2 W and Camera Module 3 setup (MIT, README in French) for a Bambu Lab A1 in LAN mode: it takes a photo at every layer once a print starts and assembles an MP4 at the end, with a WebRTC live view through MediaMTX and remote access over Tailscale.
 - **[Spoolwatch](https://github.com/aaravghub/spoolwatch)** — Print failure detection (MIT) using the printer's own chamber camera: on CoreXY models it compares frames with the job's G-code footprint and can pause the print, and an ONNX classifier scores every model's frames for spaghetti; runs as a Home Assistant add-on, in Docker or with Python.
+- **[Porthole for Bambu](https://github.com/byassin/porthole-for-bambu)** — Floating desktop widgets for Windows and Mac (MIT) that show a Bambu Lab printer's live camera with print progress, temperatures and AMS, talking straight to the printer on your network with no cloud or account.
 
 ## Dashboards, displays & apps
 
@@ -573,6 +575,8 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[bambulab_metrics_exporter](https://github.com/TheBlackBush/bambulab_metrics_exporter)** — Read-only Prometheus exporter (Python, GPL-3.0, Docker) that reads printer status over the local network or Bambu Cloud, including temperatures, AMS filament and errors, with a ready-made Grafana dashboard.
 - **[itzStats](https://github.com/Wambo-20/itzstats)** — Local 3D-print statistics for Bambu Lab printers (Go, GPL-3.0; German README): print time, jobs, success rate and estimated filament use, plus streaks, medals and yearly recaps. Records on Windows or from an always-on Home Assistant / NAS install, Raspberry Pi or old Android phone; no cloud or account. Beta.
 - **[BambuStatus](https://github.com/balse64/BambuStatus)** — Native Rust and GTK 4 monitor (GPL-3.0) for Bambu Lab printers on KDE Plasma and Wayland: print progress and temperatures in a window, remaining time on the tray icon; English, German, French, Italian and Spanish UI.
+- **[Bambu Monitor (e-ink)](https://github.com/TheFilipcom4607/bambu-monitor)** — CircuitPython desk monitor on a Waveshare 2.13" e-Paper and Seeed XIAO ESP32-S3 that reads the printer's local MQTT feed (no cloud) and shows state, progress, time left, layers, temperatures and the active AMS slot; no license file.
+- **[Bambu Status](https://github.com/Tiwas/bambu-status)** — Lightweight native Windows system-tray monitor (Rust + Win32 + Direct2D, MIT) showing live telemetry for one or more Bambu Lab printers over LAN or cloud without keeping Bambu Studio open.
 
 ## Bridges & AI agents
 
@@ -618,6 +622,7 @@ Whether a tool talks to the printer on your local network or through Bambu Cloud
 - **[Homebridge Bambu Lab](https://github.com/trinityhades/homebridge-bambu-lab)** — Homebridge plugin (TypeScript, Apache-2.0) that brings one or more Bambu Lab printers into Apple Home over local MQTT: chamber light, optional pause/resume switch, print speed slider and camera with HomeKit Secure Video support.
 - **[Bambu Lab MCP Server (synman)](https://github.com/synman/bambu-mcp)** — MCP server (Python, no license file) built on bambu-printer-manager that lets AI agents monitor and control Bambu Lab printers over the LAN, with a REST API and live camera streams from the same process; state-changing tools refuse to run unless called with explicit user permission.
 - **[Bambu Studio connector for Claude](https://github.com/Gurkenglas1/bambu-studio-connector)** — Unofficial local MCP server (Python, MIT, beta) that lets Claude slice 3D models with your own Bambu Studio, check your Bambu Lab printer and, if you allow it, start prints.
+- **[bambu-3mf (Claude Code skill)](https://github.com/woolimi/bambu-3mf)** — Claude Code skill that turns STL parts into ready-to-print Bambu Studio `.3mf` projects for any Bambu Lab printer, choosing settings per part and using Bambu Studio's own command line to write, check and slice each project with print time, weight and cost.
 
 ## Closed-source / commercial (for reference)
 
