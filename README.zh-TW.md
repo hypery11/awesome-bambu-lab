@@ -319,6 +319,8 @@
 - **[CalibRing-HaYTooL](https://github.com/HaYToKoRaZ/CalibRing-HaYTooL)** — 離線的單一 HTML 檔工具（Windows 與 Linux，README 有英文與土耳其文），產生可直接列印的四物件 `.3mf` 校正盤，每個物件都已為 OrcaSlicer 與 Bambu Studio 設好 X-Y 孔洞補償與輪廓補償；未附授權檔。已失效（404，檢查日期 2026-12-22）。
 - **[String Art Winder](https://github.com/gelepdesign/string-winder)** — 給 Bambu Lab A1、A1 mini 或 A2L 使用的瀏覽器 G-code 產生器、現成工作檔與說明：印表機先印出帶釘的框架、暫停，再用夾在工具頭上的針自動繞出線繪；已在 A1 上測試，A1 mini 與 A2L 的檔案依官方 Bambu Studio 設定檔產生，尚未在實機測試；未附授權檔。
 - **[PrintBill](https://github.com/PrintBill/PrintBill-rs)** — 本機 Windows 列印記帳 App（MIT，Rust）：讀取切好的 Bambu Studio `.gcode.3mf` 檔（包括 Bambu 線材設定檔與 AMS／料捲資訊），計算每次列印的線材、電費、機器費與其他費用，並輸出 PDF 費用明細；離線使用，不需雲端或帳號。
+- **[blendsvg](https://github.com/drak42/blendsvg)** — Blender 4.5 以上版本的外掛與命令列工具（GPL-3.0），把 SVG 圖案切進模型表面，做成與表面齊平的嵌入件供多色列印：圖案像貼紙一樣貼合曲面，下方一定保留最小壁厚；輸出的 3MF 每種 SVG 顏色各是一個零件，在 OrcaSlicer 中已各自分配好線材，在 Bambu Studio 中則要自行為每個零件指定線材；早期版本（0.1）。
+- **[stljoiner](https://github.com/drak42/stljoiner)** — Python 工具（MIT，`pipx install stljoiner`），提供本機網頁介面與命令列，依切割面把分割列印的零件拼回原位（包括插銷、階梯式切割與鳩尾榫），並存成一個水密實體，或在 3MF 中保留為獨立物件以供多色列印；可讀寫 STL、3MF、OBJ、PLY、OFF 與 GLB。
 - **[Bambu X2D Quiet Vibration Calibration (No Skip)](https://github.com/Brakedirt/Bambu-X2D-Quiet-Vibration-Calibration-No-Skip-)** — 切片／G-code 修改方案，在 Bambu Lab X2D 上還原早期較安靜的震動校準流程，不關閉輸入整形也不跳過震動掃描。
 - **[Bambu Studio Debian Package](https://github.com/gymZJ/bambu-studio-deb)** — GitHub Actions 打包流程（MIT），從上游原始碼建置原生 Debian 13 `.deb` 套件的 Bambu Studio。
 - **[Filamend](https://github.com/filamend/filamend)** — 針對 Bambu Lab H3C 的 Bambu Studio 設定檔產生器（Python，AGPL-3.0），依線材與列印風格對照表自動生成。
