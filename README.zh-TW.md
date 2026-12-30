@@ -2,7 +2,7 @@
 
 ![Awesome Bambu Lab](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-505-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--30-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-511-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--30-brightgreen)](https://github.com/hypery11/awesome-bambu-lab/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-bambu-lab/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -35,20 +35,22 @@
 - **[BambuTagger-Gateway](https://github.com/VID-PRO/BambuTagger-Gateway)** — ESP32-S3 韌體（GPL-3.0），為 Bambu Lab 印表機中繼 MQTT、鏡頭與 FTPS，讓超過三個客戶端同時連線，內建網頁介面可設定、OTA 更新與看日誌；所有流量都留在區網內。 _(區網模式、API 與函式庫)_
 - **[3D Printer Card](https://github.com/juju35/ha-3d-printer-card)** — Home Assistant 的 Lovelace 卡片（MIT），透過你既有的整合顯示並控制 Bambu Lab、Klipper、OctoPrint、PrusaLink、Creality 等印表機：預覽圖或即時鏡頭、進度、溫度、AMS 線材、列印成本，以及暫停／繼續／停止。 _(Home Assistant 與自動化)_
 - **[Bambu P1 offline update outside China](https://github.com/blackjw1212/bambu-p1-offline-update-outside-china)** — 教學與 Node.js 腳本（MIT，繁體中文，附英文摘要），說明如何在中國大陸境外，用 Bambu Lab 原廠簽章韌體更新大陸版 P1 系列印表機，不需帳號，也不用退出 LAN-only 模式；在一台 P1S 上實測過。 _(韌體與硬體改裝)_
+- **[ESPHome Firmware for Panda Status P2](https://github.com/davidc/esphome-panda-status-p2)** — 適用於 BIQU（BIGTREETECH）Panda Status P2 燈條的開源 ESPHome 韌體（GPL-3.0），可自行調整，由 Home Assistant 原生控制，並附有可選用的 Bambuddy 藍圖。 _(韌體與硬體改裝)_
 - **[threemf](https://github.com/guanchzhou/threemf)** — macOS 的 Quick Look 外掛（Swift，MIT），在 Finder 裡預覽 `.3mf`、`.stl` 與 `.gcode` 檔：內嵌縮圖、互動式 3D 檢視，並可用圖層滑桿預覽 Bambu／Orca 切好盤面的刀具路徑，另附選用的命令列工具。 _(切片、設定檔與 G-code)_
 - **[Non-planar OrcaSlicer plugin](https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin)** — 切片流程外掛（Python，AGPL-3.0），替原版 OrcaSlicer 2.5 以上加入非平面列印：曲面頂層、傾斜／圓錐／螺旋圖層與免支撐懸空，並依你量測的列印頭間隙檢查；附 Bambu Lab A1 指南。 _(切片、設定檔與 G-code)_
 - **[h2c-preload](https://github.com/SK360/h2c-preload)** — H2C 專用的實驗性 Bambu Studio 後處理腳本（Python，MIT），在啟動階段就為右側所有 Vortek 熱端預先進料，列印途中首次使用各顏色時只需快速換頭；使用取自原廠 G-code 的未公開指令。 _(切片、設定檔與 G-code)_
-- **[PlateTemps](https://github.com/halfdome/PlateTemps)** — 原生 macOS 工具（Swift，MIT，預覽版），在一張表格中批次編輯 Bambu Studio 各線材預設的列印板溫度，可與預設值比對、備份與還原；會直接修改 Bambu Studio 的設定檔。 _(切片、設定檔與 G-code)_
 
 <details>
-<summary>本週另外新增 16 條</summary>
+<summary>本週另外新增 22 條</summary>
 
+- **[PlateTemps](https://github.com/halfdome/PlateTemps)** — 原生 macOS 工具（Swift，MIT，預覽版），在一張表格中批次編輯 Bambu Studio 各線材預設的列印板溫度，可與預設值比對、備份與還原；會直接修改 Bambu Studio 的設定檔。 _(切片、設定檔與 G-code)_
 - **[BlobGuard](https://github.com/FrittenFritz/blobguard)** — 瀏覽器工具（MIT，beta），為已切片的 Bambu Lab `.gcode.3mf` 加入定時噴嘴清潔，支援單噴嘴與雙噴嘴；檔案不會離開你的裝置。作者建議第一次清潔時在旁看顧。 _(切片、設定檔與 G-code)_
 - **[bambu-filament-preset](https://github.com/OMGitsLone/bambu-filament-preset)** — 適用 Claude、ChatGPT / Codex 與 Gemini 的 Agent Skill（Python，MIT），可在 macOS、Windows、Linux 上為 Bambu Studio 建立並安裝自訂使用者耗材預設，內含以 Bambu Studio 內建基礎設定為依據的 16 個耗材品牌調校目錄與顏色色票。 _(切片、設定檔與 G-code)_
 - **[MeshLib Repair for Bambu Studio](https://github.com/Guyanonymous-x/BambuStudio-MeshLib-Repair)** — 非官方的 Windows 附加元件（AGPL-3.0），在 Bambu Studio 的右鍵選單加入以 MeshLib 修復損壞 STL 與 3MF 模型的功能：可自動修復，或完整掃描並列出所有問題。 _(切片、設定檔與 G-code)_
 - **[etsy-to-bambuddy](https://github.com/JoooostB/etsy-to-bambuddy)** — 小型自架 Go 服務（MIT），把已付款、未出貨的 Etsy 訂單排進 Bambuddy 列印佇列；對 Etsy 只讀取訂單、不儲存買家資料，工作預設需手動開始。 _(列印農場與佇列)_
 - **[AMS Tag Writer](https://github.com/VolksRat71/bambu-ams-tag-ui)** — 逐步教學與 Mac App（MIT，Apple 晶片），用 Proxmark3 Easy 寫入 RFID 標籤，讓 AMS 辨識第三方線材的類型與顏色；寫入的是既有 Bambu 標籤的複本，因此無法自訂顏色。在搭配一台 AMS 的 P1S 上測試過。 _(線材、AMS 與 RFID)_
 - **[TagMySpool](https://github.com/masgar/TagMySpool)** — 用 ESP32 加 RC522 讀卡器與 macOS 或 Windows App（GPL-3.0）讀取 Bambu Lab 線材 RFID 標籤，並寫入空白標籤，讓 AMS 把第三方線材辨識成最接近的 Bambu 材料與顏色；附韌體與可列印外殼。 _(線材、AMS 與 RFID)_
+- **[micro-tools-free](https://github.com/carmancorm-sys/micro-tools-free)** — Chrome 擴充功能與瀏覽器計算器（MIT，無追蹤），可估算 Bambu Lab AMS 換料廢料與擦拭塔的成本，以及整體 3D 列印成本與列印農場的批次需求。 _(線材、AMS 與 RFID)_
 - **[Porthole for Bambu](https://github.com/byassin/porthole-for-bambu)** — Windows 與 Mac 的桌面浮動小工具（MIT），顯示 Bambu Lab 印表機的即時鏡頭畫面以及列印進度、溫度與 AMS；直接透過區網連線印表機，不需雲端或帳號。 _(鏡頭與縮時)_
 - **[bambulab_metrics_exporter](https://github.com/TheBlackBush/bambulab_metrics_exporter)** — 唯讀的 Prometheus exporter（Python，GPL-3.0，Docker），透過區域網路或 Bambu Cloud 讀取印表機狀態，包括溫度、AMS 線材與錯誤，並附現成的 Grafana 儀表板。 _(儀表板、螢幕與 App)_
 - **[itzStats](https://github.com/Wambo-20/itzstats)** — Bambu Lab 印表機的本機列印統計（Go，GPL-3.0；README 為德文）：列印時間、工作數、成功率與估計耗材用量，另有連續紀錄、獎章與年度回顧。可在 Windows 上記錄，或由常駐的 Home Assistant / NAS、Raspberry Pi、舊 Android 手機記錄；不需雲端或帳號。測試版。 _(儀表板、螢幕與 App)_
@@ -57,8 +59,12 @@
 - **[Bambu Status](https://github.com/Tiwas/bambu-status)** — 輕量的 Windows 原生系統匣監看程式（Rust + Win32 + Direct2D，MIT），可透過區網或雲端顯示一台或多台 Bambu Lab 印表機的即時狀態，不必開著 Bambu Studio。 _(儀表板、螢幕與 App)_
 - **[3DPrintAccess](https://github.com/behofer/3DPrintAccess)** — 非官方 Windows App（Python，早期開發，德文與英文），讓視障使用者以螢幕閱讀器操作 Bambu Lab 印表機：朗讀狀態變化與印表機訊息、暫停或取消列印、用 Bambu Studio 設定檔切片 STL/3MF 並送出列印；控制印表機需開啟開發者模式。 _(儀表板、螢幕與 App)_
 - **[BambuLab-Discord-RPC](https://github.com/SimeonYTRoot/BambuLab-Discord-RPC)** — Python 腳本（GPL-3.0），把目前的 Bambu Lab 列印工作名稱與進度顯示為 Discord Rich Presence 狀態。 _(儀表板、螢幕與 App)_
+- **[Thingport](https://github.com/Thingport/Thingport)** — 自架 Docker 的 3D 列印模型庫（TypeScript，AGPL-3.0），可從 MakerWorld 匯入模型及其列印設定檔、持續同步 MakerWorld 收藏集、將 3MF 檔轉成適合 Bambu Studio、OrcaSlicer 等切片軟體的副本並開啟，也能把自己的模型發佈到 MakerWorld。 _(儀表板、螢幕與 App)_
 - **[Bambu Studio connector for Claude](https://github.com/Gurkenglas1/bambu-studio-connector)** — 非官方的本機 MCP 伺服器（Python，MIT，測試版），讓 Claude 用你自己的 Bambu Studio 切片 3D 模型、查看 Bambu Lab 印表機狀態，並在你允許時開始列印。 _(橋接與 AI 代理)_
 - **[bambu-3mf (Claude Code skill)](https://github.com/woolimi/bambu-3mf)** — Claude Code 技能，把 STL 零件轉成可直接列印的 Bambu Studio `.3mf` 專案，適用各款 Bambu Lab 印表機：依每個零件選擇設定，並以 Bambu Studio 本身的命令列寫入、檢查與切片，附上列印時間、重量與成本。 _(橋接與 AI 代理)_
+- **[GridfinityTool](https://gridfinitytool.com)** — 閉源的瀏覽器工具，可產生 Gridfinity 收納盒與底板，將過大的底板以燕尾榫切割成適合 Bambu Lab A1 mini（180 mm）和 P1S／X1C（256 mm）列印平台的大小，並匯出 STL 與多板 3MF 檔案。 _(閉源／商業（對照用）)_
+- **[PlotBed Studio](https://plot.deepfundai.com/)** — 閉源的瀏覽器工具，可將 SVG 與 Hershey 單線文字轉成筆繪 G-code（關閉加熱與出料），提供多款 Bambu Lab 機型的預設值，並檢查印表機上不應繪圖的區域。 _(閉源／商業（對照用）)_
+- **[AI3DMesh](https://ai3dmesh.com/3mf-to-stl)** — 閉源且部分功能需付費的瀏覽器工具，可將 MakerWorld 與 Bambu Studio 的 3MF 檔轉成 STL；瀏覽器預覽免費，登入後有 2 次免費匯出額度，之後的匯出方案每包 19 美元起。 _(閉源／商業（對照用）)_
 
 </details>
 
@@ -233,6 +239,7 @@
 - **[BMCU A1 Lite](https://github.com/kolengri/bmcu-a1-lite)** — 實驗性的 BMCU 370C 韌體，替韌體 01.08.01.00 的 A1 實作 AMS Lite 協定，搭配原版 Bambu Studio 使用；目前只有作者自己的板子回報成功印過一次雙色件。
 - **[A1 hotend sensor board RE](https://github.com/rjacobs1969/bambulab_a1_filament_sensor)** — Bambu Lab A1 噴頭感測板的逆向工程筆記：8-pin 排線腳位、電路圖、三顆霍爾感測器（有無線材、切刀位置、纏線）、實測電壓，以及轉接 EBB42 的轉接板。
 - **[Panda State](https://github.com/ImSammyTTV/Panda-State)** — BIQU ESP32-C3 Panda 燈板（P2S/X2D 用的 Panda Status P2 等）的開源替代韌體，增加燈效，並支援透過 MQTT 接 Home Assistant 與開放 HTTP API。
+- **[ESPHome Firmware for Panda Status P2](https://github.com/davidc/esphome-panda-status-p2)** — 適用於 BIQU（BIGTREETECH）Panda Status P2 燈條的開源 ESPHome 韌體（GPL-3.0），可自行調整，由 Home Assistant 原生控制，並附有可選用的 Bambuddy 藍圖。
 - **[BamButton-IDF](https://github.com/FLsmaier/BamButton-IDF)** — Bambutton 的純 ESP-IDF 移植版，用於 ESP32-C3 Super Mini：實體按鈕會輪詢 Bambuddy，在印表機等待清空列印板時閃爍 LED，按下後透過 Bambuddy API 送出清板確認；透過板子自己的熱點進行設定。
 - **[bambu-a1-exhaustfan（fanctl）](https://github.com/ginbourbonwhisky/bambu-a1-exhaustfan)** — XIAO ESP32C3 外掛裝置：透過區網 MQTT 讀取拓竹 A1 mini 的噴頭與熱床溫度，自動調整 120 mm 4-pin PWM 排氣風扇（列印中強、冷卻前弱、溫度更低就停），另有按鈕可手動切換風速；附韌體、電路圖、PCB 與 3D 列印外殼；只讀取資料，不會操作印表機；README 為日文。
 - **[SeizuCutter](https://github.com/seizu/seizuCutter)** — 桌面 App（Windows、macOS、Linux），在列印頭裝上彈簧式拖刀配件後，把 Bambu Lab 印表機當成切割機使用：匯入 SVG 或扁平 STL、擺到熱床上、校正後切割轉印貼紙、熱轉印膜、紙張或模板膜，全程透過區網、不需 Bambu Studio 或雲端；切割時印表機不加熱也不擠出。
@@ -433,6 +440,7 @@
 - **[3DPrint-Filament-RFID-Tool](https://github.com/m0h31h31/3DPrint-Filament-RFID-Tool)** — Android 應用程式（Kotlin），直接透過手機 NFC（Mifare Classic）讀取、複製與管理 Bambu Lab、Creality 與 Snapmaker 耗材 RFID 標籤，無需額外硬體。
 - **[AMS Tag Writer](https://github.com/VolksRat71/bambu-ams-tag-ui)** — 逐步教學與 Mac App（MIT，Apple 晶片），用 Proxmark3 Easy 寫入 RFID 標籤，讓 AMS 辨識第三方線材的類型與顏色；寫入的是既有 Bambu 標籤的複本，因此無法自訂顏色。在搭配一台 AMS 的 P1S 上測試過。
 - **[TagMySpool](https://github.com/masgar/TagMySpool)** — 用 ESP32 加 RC522 讀卡器與 macOS 或 Windows App（GPL-3.0）讀取 Bambu Lab 線材 RFID 標籤，並寫入空白標籤，讓 AMS 把第三方線材辨識成最接近的 Bambu 材料與顏色；附韌體與可列印外殼。
+- **[micro-tools-free](https://github.com/carmancorm-sys/micro-tools-free)** — Chrome 擴充功能與瀏覽器計算器（MIT，無追蹤），可估算 Bambu Lab AMS 換料廢料與擦拭塔的成本，以及整體 3D 列印成本與列印農場的批次需求。
 
 ## 鏡頭與縮時
 
@@ -582,6 +590,7 @@
 - **[Bambu Status](https://github.com/Tiwas/bambu-status)** — 輕量的 Windows 原生系統匣監看程式（Rust + Win32 + Direct2D，MIT），可透過區網或雲端顯示一台或多台 Bambu Lab 印表機的即時狀態，不必開著 Bambu Studio。
 - **[3DPrintAccess](https://github.com/behofer/3DPrintAccess)** — 非官方 Windows App（Python，早期開發，德文與英文），讓視障使用者以螢幕閱讀器操作 Bambu Lab 印表機：朗讀狀態變化與印表機訊息、暫停或取消列印、用 Bambu Studio 設定檔切片 STL/3MF 並送出列印；控制印表機需開啟開發者模式。
 - **[BambuLab-Discord-RPC](https://github.com/SimeonYTRoot/BambuLab-Discord-RPC)** — Python 腳本（GPL-3.0），把目前的 Bambu Lab 列印工作名稱與進度顯示為 Discord Rich Presence 狀態。
+- **[Thingport](https://github.com/Thingport/Thingport)** — 自架 Docker 的 3D 列印模型庫（TypeScript，AGPL-3.0），可從 MakerWorld 匯入模型及其列印設定檔、持續同步 MakerWorld 收藏集、將 3MF 檔轉成適合 Bambu Studio、OrcaSlicer 等切片軟體的副本並開啟，也能把自己的模型發佈到 MakerWorld。
 
 ## 橋接與 AI 代理
 
@@ -637,6 +646,9 @@
 - **[SliceDock](https://slicedock.com/3mf-to-stl/)** — 免費、在瀏覽器本機執行的 3D 列印前處理工具（閉源；免上傳檔案、免註冊）：可將 MakerWorld 與 Bambu Studio 的多零件 3MF 拆成 STL／ZIP、為 Bambu Studio 2.7+ 解碼 Draco GLB 並修正公釐比例與 Z 軸朝上、估算 AMS 線材與換色沖洗成本，以及依 180 mm 或 256 mm 列印床切分 Gridfinity 底板。
 - **[DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender)** — 給 Blender 5.2 用的免費 MCP 伺服器與代理技能，讓程式代理以公釐為單位建模、算圖並檢查可列印零件：附 3D 列印檢查（流形幾何、壁厚、尺寸範圍）、匯出 STL 與 glTF，以及一支為 Bambu Lab H3C 成型空間準備並擺放零件的腳本。以 PolyForm Shield 1.0.0 公開原始碼（source-available），並非開源。
 - **[SVGtoFab](https://svgtofab.com/)** — 閉源的瀏覽器工具，用來準備要在 Bambu Studio 多色列印的 SVG 圖稿：匯出前會展開筆畫、去除顏色之間的重疊、依噴嘴尺寸檢查過細的字樣並分配線材槽。單色 STL 與 DXF 匯出免費；多色 3MF 匯出需按檔付費。
+- **[GridfinityTool](https://gridfinitytool.com)** — 閉源的瀏覽器工具，可產生 Gridfinity 收納盒與底板，將過大的底板以燕尾榫切割成適合 Bambu Lab A1 mini（180 mm）和 P1S／X1C（256 mm）列印平台的大小，並匯出 STL 與多板 3MF 檔案。
+- **[PlotBed Studio](https://plot.deepfundai.com/)** — 閉源的瀏覽器工具，可將 SVG 與 Hershey 單線文字轉成筆繪 G-code（關閉加熱與出料），提供多款 Bambu Lab 機型的預設值，並檢查印表機上不應繪圖的區域。
+- **[AI3DMesh](https://ai3dmesh.com/3mf-to-stl)** — 閉源且部分功能需付費的瀏覽器工具，可將 MakerWorld 與 Bambu Studio 的 3MF 檔轉成 STL；瀏覽器預覽免費，登入後有 2 次免費匯出額度，之後的匯出方案每包 19 美元起。
 
 ## 相關列表
 
